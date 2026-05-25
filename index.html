@@ -1,0 +1,1543 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Hotelera — Gerencie seu hotel sem planilha e sem dor de cabeça</title>
+<link rel="icon" type="image/png" href="data:image/png;base64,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" />
+<meta name="description" content="Reservas, faturas, despesas e fluxo de caixa em um único sistema. DRE automático, disponibilidade em tempo real e backup na nuvem. Para pousadas, hotéis e hostels." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:           #23282d;
+    --bg-2:         #2a3036;
+    --panel:        #2f363d;
+    --panel-2:      #353d45;
+    --card:         #313840;
+    --line:         rgba(255,255,255,.07);
+    --line-strong:  rgba(255,255,255,.12);
+    --ink:          #f4f1ec;
+    --ink-soft:     #c3c8cd;
+    --muted:        #969da4;
+    --muted-2:      #767d84;
+    --bronze:       #c08c4f;
+    --bronze-2:     #ad7a40;
+    --gold:         #e2c466;
+    --gold-soft:    #cdab55;
+    --green:        #6dbf8f;
+    --amber:        #e0aa5b;
+    --red:          #d98073;
+    /* status colors — Hotelera availability */
+    --st-green:     #1fa85a;
+    --st-red:       #e8423c;
+    --st-yellow:    #f2c200;
+    --st-navy:      #1a2236;
+    --radius:       18px;
+    --radius-sm:    12px;
+    --shadow:       0 24px 60px -20px rgba(0,0,0,.6);
+    --maxw:         1240px;
+    --display:      "Fraunces", Georgia, serif;
+    --sans:         "Hanken Grotesk", system-ui, sans-serif;
+  }
+
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{
+    font-family:var(--sans);
+    background:var(--bg);
+    color:var(--ink);
+    line-height:1.6;
+    overflow-x:hidden;
+    -webkit-font-smoothing:antialiased;
+  }
+  ::selection{background:var(--bronze);color:#fff}
+  ::-webkit-scrollbar{width:10px;height:10px}
+  ::-webkit-scrollbar-thumb{background:#4a525a;border-radius:8px}
+  ::-webkit-scrollbar-track{background:var(--bg)}
+  a{color:inherit;text-decoration:none}
+  img{max-width:100%;display:block}
+
+  /* ---------- atmosphere ---------- */
+  .grain{
+    position:fixed;inset:0;pointer-events:none;z-index:1;opacity:.035;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    mix-blend-mode:overlay;
+  }
+
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 28px;position:relative;z-index:2}
+
+  /* ---------- buttons ---------- */
+  .btn{
+    display:inline-flex;align-items:center;gap:.55rem;
+    font-family:var(--sans);font-weight:600;font-size:1rem;
+    padding:.95rem 1.7rem;border-radius:999px;cursor:pointer;border:none;
+    transition:transform .25s cubic-bezier(.2,.8,.2,1), box-shadow .25s, background .25s;
+    letter-spacing:.01em;white-space:nowrap;
+  }
+  .btn-primary{
+    background:linear-gradient(135deg,var(--bronze) 0%,var(--bronze-2) 100%);
+    color:#fff;
+    box-shadow:0 14px 34px -12px rgba(192,140,79,.65), inset 0 1px 0 rgba(255,255,255,.18);
+  }
+  .btn-primary:hover{transform:translateY(-3px);box-shadow:0 22px 44px -12px rgba(192,140,79,.8), inset 0 1px 0 rgba(255,255,255,.25)}
+  .btn-ghost{
+    background:rgba(255,255,255,.04);color:var(--ink);
+    border:1px solid var(--line-strong);
+  }
+  .btn-ghost:hover{transform:translateY(-3px);border-color:var(--gold-soft);background:rgba(255,255,255,.07)}
+  .btn-lg{padding:1.15rem 2.3rem;font-size:1.08rem}
+  .btn .arrow{transition:transform .25s}
+  .btn:hover .arrow{transform:translateX(4px)}
+
+  /* ---------- shared type ---------- */
+  .eyebrow{
+    font-size:.78rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase;
+    color:var(--gold);display:inline-block;
+  }
+  h1,h2,h3{font-family:var(--display);font-weight:600;line-height:1.07;letter-spacing:-.012em}
+  .section-head{text-align:center;max-width:760px;margin:0 auto 64px}
+  .section-head h2{font-size:clamp(2.1rem,4.6vw,3.4rem);margin:18px 0 18px}
+  .section-head p{color:var(--muted);font-size:1.15rem;max-width:620px;margin:0 auto}
+  .accent{color:var(--gold)}
+
+  section{padding:clamp(80px,11vw,140px) 0;position:relative}
+
+  /* ---------- reveal ---------- */
+  .reveal{opacity:0;transform:translateY(28px);transition:opacity .8s ease, transform .8s cubic-bezier(.2,.8,.2,1)}
+  .reveal.in{opacity:1;transform:none}
+  .reveal[data-d="1"]{transition-delay:.08s}
+  .reveal[data-d="2"]{transition-delay:.16s}
+  .reveal[data-d="3"]{transition-delay:.24s}
+  .reveal[data-d="4"]{transition-delay:.32s}
+
+  /* ===================== ANNOUNCE BAR ===================== */
+  .announce{
+    background:linear-gradient(90deg,#2b3137,#343c44,#2b3137);
+    border-bottom:1px solid var(--line);
+    text-align:center;font-size:.86rem;color:var(--ink-soft);
+    padding:.6rem 1rem;position:relative;z-index:60;
+  }
+  .announce b{color:var(--gold)}
+
+  /* ===================== NAV ===================== */
+  header.nav{
+    position:sticky;top:0;z-index:50;
+    background:rgba(35,40,45,.72);backdrop-filter:blur(14px);
+    border-bottom:1px solid transparent;transition:border-color .3s, background .3s;
+  }
+  header.nav.scrolled{border-bottom-color:var(--line);background:rgba(35,40,45,.9)}
+  .nav-inner{display:flex;align-items:center;justify-content:space-between;height:74px}
+  .logo{display:flex;align-items:center;gap:12px}
+  .logo .mark{
+    width:42px;height:42px;border-radius:11px;flex:none;
+    background:#0b0c0e url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPAAAADwCAYAAAA+VemSAAABCGlDQ1BJQ0MgUHJvZmlsZQAAeJxjYGA8wQAELAYMDLl5JUVB7k4KEZFRCuwPGBiBEAwSk4sLGHADoKpv1yBqL+viUYcLcKakFicD6Q9ArFIEtBxopAiQLZIOYWuA2EkQtg2IXV5SUAJkB4DYRSFBzkB2CpCtkY7ETkJiJxcUgdT3ANk2uTmlyQh3M/Ck5oUGA2kOIJZhKGYIYnBncAL5H6IkfxEDg8VXBgbmCQixpJkMDNtbGRgkbiHEVBYwMPC3MDBsO48QQ4RJQWJRIliIBYiZ0tIYGD4tZ2DgjWRgEL7AwMAVDQsIHG5TALvNnSEfCNMZchhSgSKeDHkMyQx6QJYRgwGDIYMZAKbWPz9HbOBQAAAhhUlEQVR42u2deZxeZX3ov8/znPNusyeTQBaWoBDZQRY3rNaF3t4q1ntve11qb2up1ept68qndUfQVlsUUfRyvW5QcOFKq5WKVAQRCZsIBEiAoJCQkGSSmcz6vu95nufXP86ZyUJmMoGZMJP3980nmfc9mXnfmTPne36/37MaQFAUZV5i9RQoigqsKIoKrCiKCqwoKrCiKCqwoigqsKIoKrCiqMCKoqjAiqKowIqiAiuKogIriqICK4qiAiuKCqwoypwl0VOgHAiMMThrWnb1CAOEKIjIjL+ursihKBqBDQZBjMFg9nqnYJe7xbP1fLbfQ6C4y+p9cTzyiggrlvfwktOX0Gx4jDUtdQ5EhFKacOOqDWzYPDhxTuaUwBYBHCIghKf+EHPs+YF6j1bHWYsPgZecdhiXX/Rb7OgfwbnWanoJMdLV2cbr3nYdGzYPYq0hhDkmsLGOECPvOfcMfvespQwON3HOTD8Mjh/bn7BnprDHTPJ6e74n0wjNexYbe/meRMBZqDeFd55/I1v7Rmf0TjvfaTQ9/f2jDAyMtaTAPhiamZ/DKbTJ08YTVnTyyhcuZtuOJolrnVRJBJyDkbpQSW2RPubHlTyVTpzFFX9b64eHxFmMMXNY4ILRhmdwpMnwyC4RuIUEHq0LRKYI5YoyhwW2RXeBLf62ksDW5n8V5UChl5uiqMCKoqjAiqKowIqiAiuKogIriqICK/Me7QtXgRVFUYEVRQVWFEUFVhRFBVYUFVhRFBVYURQVWFEUFVhRVGBFUVRgRVFUYEVRVGBFUYEVRVGBFUVRgRVFBVYURQVWFEUFVhRFBVYUFVhRFBVYURQVWFFUYD0FiqICK4qiAiuKogIrigqsKIoKrCiKCqwoigqsKCqwoigqsKIoKrCiqMCKoqjAiqKowIqiqMCKogIriqICK4qiAiuKogIrigqsKIoKrCiKCqwoKrCiKCqwoigqsKIoKrCiqMCKoqjAiqKowIqiqMCKogIriqICK4qiAiuKCqwoigqsKIoKrCiKCqwoKrCiKHOIRE+B8kwwE//sPLLrMWcNgsFaoydLBVZmRUIz/tHsVcgJJP9HABFBZOIQu37Srsca0QMwOuoxRiVWgZX9jpBixuU0mOIxAlGEKIJIbtv4x92RKSswZy1pCuXUUkodpTShXLZUyymVcolaLSVN4IWnLqaZBZVYBZ7bRJE5EFEN1uwMrTGASByPjU9RvL1apqO9RHdnld6eEt2dFTraHJ3tFbraKrTVDLVKQq2aUqsmVCqGaqlEpZpQKaeUyoZyyVBJE0qpI0mE1BnSxOBcgjEWH+uMjjY0lVaB5xIyHuOIMX9UK7sDepEawFgzkQaHkEfUsFtua+npbmPJojYOO7SNFcs7OWJpB4ceUmNpb41FPTXa2y21qqNSNiTOYo3FGoMhEDFEwEjM0+doIAqRSIx5Kh2kiOAxEovHjaYgkhVnSetgFXgOJqhBgCi0V0uUK45b7t7OYFHv5SnpDEdkY7EGnLEIgg8BibLLd+RYurido1cs4JijOlj5nB6OPrKDI5d0sbC7RK3iSJ0gRohBCCGShUAIEKNnbFSIYnbWsrs1TeXHMTLeVDXRimUmbmZMPDbGYIzFjKfoesGowHMm9koeddsqlrRc45cP9nHZVWv43o/X0Whk45f6jDUy5TIYYoQYhUjeOJQmjqOP6OaUExbz/OOWcNLKTo5c3kZvV5VSaogSCb5JswlZbDI0LEQphDRFBC/CtzEGYw2Op7Rk7RnzJzm+t8eCaOBVgedS1uxjoFpKqdYq3LtmO1+68pdc/aM1NJqBvGvdTFJv7l9qbG1u73haPJ6yH3XYAs48eREvOvUQTjnuEJ57WInOtgoAWZZRzzxDo6NEMdg9bgDWGu38V4FbLVMWRCzRR5IUerva+PWGEb5wyX1885oHGKs3AHDOFDXh05M3F81hjCEET4j5HaNcTjnthEN5xRlLeNFpyzn26E56uxwGaDQ9jWZk+46xXHALDovbLZLKLvW6ogK3GCGCjYEFnSnbR4SLvno/X7jiV2zZNgZYksThfSSEpy+utYYQLRIDAOVSyuknHsp/+a3lvOIFh3P0UTWqZUuzGak36wwMWMQYjBWMMTg3WWore0lrFRX4oG+eMkTyxp2OWopYx7evf5KLLrudBx7ty0+ec4QAIQ+V+42zpkiRc/mNgeefsIzfe/lyzj5rOccc1U2tJNTrnrExz+hoxJqYtxAnVqOqogJPRhYjqUvp7nbcuXqIT375Lq7/+aNFqmyJMW8BBgPTTZkNGCzW5l8fYgCE5Yd0c86rVvD6Vx3FiSu7aGsTGmPC2FidsVHBWjDWFr8st0dkVVRgZWfCKRBjpKuzxMAQfPjie/jSFffSyDKcSxAJe0Tc6YlkDDhr8QFC8IDhxact442/dzS/c9Yyli4uUc8iY2NjbO83GJP3J7tJW3cVRQXOk2WJiDGEECilCW2dbVx380Y++rnbeGBdH5h8yGAMYT9al3PZrDEYm6fZPkTaqiV+9xVH8ZZzVvKSUxZSKgnDYw36BhokWIxNsW4W+o8VFfjg9DcSgBg83R1tbO6v88HP3spXr34AiHm6HIQg+yGuGR/OmN8UCNC7sMabXnssb3jtUZywYiE+1hkZaTAyJlhrSZwpOp+ixllFBZ4uwRvSRGjv7uYHNz3GBz9zK7/ZMICzDsHsdwOVMYJ1luCFQOSwJZ38r99fyRtf+1wOX9rGWN3TPzSAYc8UWTTmKirwNCtdwJB5oavDMTRm+cCnb+fLV/4yPykuIQS/X0KND5IIQQg+smxRB+e+8WTefM5RLF2UMDKc0b+9jnGCs6mmyIoK/LSjrhgQS++ChNvu2cH7PvVzfvXgZowFIwYf/H6UuQZnLSEEQhB6e9p46x8ex1v/2zEsP6TG4Eidvv56PgIqNbvcQBRFBd5/eYNQLkG5knDJ5Wv5xOdvZ6yZkSZ52hv3Qy5rDJDLW04T/uh/HMtfv+kknnNYjaGRUfoGhnHWkTi7p/WKogLvR5jEAD5ktLWXGRgyvPP8W/j/P1oLWKzN02mMTCs45ulyLi4EXvuKo3n3uSdz5rELGKmP0dc/gnUJiVNZFRX4mekrBiHiY0ZvVxd3rB7g7R+7gTXr+iYGZMTx6XjTkNcljuiFEAIrj1rA373zTF7728uJPmPbjmGMtbjEAlGvLkUFfqbRN0oAG+nu7uEb/7KOD/zDTQyPNUlcUtS604uSE+OVfaBaLvGuPz6Jv3zz8SzohMEdY4i1OKfzfBQVeAa0zUOpj1BODCZt50P/eDuXXPHLiZR5p7xTzdzN/885OzHm+azTl/OJd7+IM0/oZHCwwfYhSBOw2g2kqMAzRzMI3ZWU/hHhHeddz3U//w3WGkQicSK7nWrEky36dB3BBzo7SnzgbWfy53/wPKxr0rd9FOsSUiu73DIURQV+hgiZN3R1JTy0ocG577+B+9ZuJk0SMu+n/SrWQhRD8JGzzlzOp9/3Yk49upu+oSFEIHEpYlRbRQWembRZDNFA8IGFPRVuu3sHbznvejZtGSJJ7LTlNSQ4l49bLqUJ7/+L0/nrt5yApcnmgRGSJMFCIa8KrKjAM0I0AfFCb087//LTx3nnh25kx0gD5wzeT69F2BiHTcBnkWOPWsRFH3kpLz21l/4dw4gYkqRY7E17hxQVeCaTZggBehe289XvPcJ7zv8ZXgTn3LTHMltriDESMuGPXnM8H3/faSxss2zfNgypKQZtKIoKPKPqRnFI9PR2t3PR11bzkc/eirGCM4YQmEaaa4pW5kCtXOaT7z+LP/3vRzE2MszAiMWVwIjVdFlRgWc8bRYHUqenp4sLv3Qfn/ryrcXgDEOQOC3pksTifeA5hy3kixe8jBef2kX/tlFMkk/xQ4zKq6jAs5E2i3h6urr4xBfv5TOX3YZLLBIMImEa9W6+/Yj3gVeddSRf/OhLOaQHtvdlJOn4O2jarMxt5t3QIUNEMHna3NnBBZfel8vrDNFLPvJqkq8c/3GtsfliclF42xtO5sqLXkl3u9A/EklK45/v9OpQNALPfNqcQmywoLuLC758D5++bNXEmOapx0Ll3T7OWkIEZwwXnHcW73rDsewYyhdBL1lTrE+nabOiAs940iwYYmyysKeDv7/sfj715VUkzhFjvvvevnDWEWKgo1biyxe+mte/Yglb+0ew1mKtKquowLNW8IqB4COLFrRzyeVrueCLP8e5PA2eWt58Gy7nHD54li7q5GuffjUvPrWLzdtHSROdgKCowLPrrwVpwqIFVb76L+v423+8BescMcZpyWtTh888K4/o4fLPnc3Kw6ts66+rvIoKPOsYIWSR3p4aV//kSd798RsxDoh2H3sQFZE3MfjMc/Ixi7ni4lezdFHCwGCTNLGaMivzHjt3vc2XWQ2ZobujzC/u7eddH/4PfN5/RBQ/5Y9lgCTJh1GeceISvnPp73DowpTh4SzvbtLfvaICzx7RCNE72muwblOTt77/OoZGmzhjdq6gMWnkFVyakPnIC09ZxncuOZsFbcLoaKaT7hUV+IDUvRHSkmeg6Xjre29gw5aRfMhjDFPKC1KkzRkvPHk5V3zu1bSXAqMNW+zgpyhaA8+uvOQrXCSVGn/93p9yz0NPToxXnjrymry12XtOP3EZV3z2bDrLGaMNwSVR+4kUjcAHghCE7u4Kn7j4Lv7txnUkSbKPWUW5vDYFHzwnHrOYKz/7KrqrGWONmEdelVfRCDz7ZD6yqKfM1675NRd/826cSwh+X2Ob8/2FQhZYefgC/vlzZ7OwIzI0Fkl0ROScyKd2Ll9kiqOyc6KI5LtCykG67n2IQggy7V1o563APga628rcft8g5/39zRhriHHfOwLmu9tHli/u4oqLf4dlixxDI17XZX6WiSIEDCYKBk++zli+QbmzFpfEfMcKk4ILWGuK3ofx9gxzkAgc6e4oUZoYd2AOPoFFoJxaBobhLz72M0brWT7JXvYtbxToqJX4+j++kqMPrzIw2ChWz1AOZJyVOB5lBGsNqbO0p44kMVhbJgKZN9SbGaP1jOERYWRMGB0bYXgko9HMiDEQIkgsBDZ7vMlU17/sVlXtPLa3oe17vq6Z5D1kkteb6nva9Zjkw3yr1Rqb++qA2cf4hXkmsFCsZyWBaqXG2z/8Mx5etxWXWkI29fhmgwUjJBgu/cQreeFJHWzb3sxnFGnNewCEhUgAsaTOUKkmlFIH1jBaF7b113liyxDr1g/y6/XDbNg0zJNPjtDXP8L2wQbDI01GxiJNH4HQAmfNgc3P28ETgY3Be0/vghoXf3Mt//qTh/JGq2zfi9A5Z/Ah8qkPvJTXv3oZfduGSVKHLlo1i2WOAFFIDZTLjnK5jIiwfTBjzdpR7l27lXvX9vHgw9t5dMMOtmwfY5d1fKe6DDAH+bJFUSLsc9bcPBM4+kh7R5XbfjnIBZesyvfWjfu+GyfO4kPgbf/zJN75puPo699BkiQaemfjd1Skxs5BVzUhScsMjzV56LFhVt27lVvu3MTdD/bx2PodhKfMx7Y46/J9p4paqciyi4as8cUZmNHUslV4lgTO96IXoOQsQyOev/zETxlrZjjr9jHSChLn8CHwyhccyYXvPYOBoUGcUXmf8W9FDBARAyIWiRFrhFo1pVSxDO4w3HpPHzes2shPbt3A/Q9vpdkMu/1encuHseZCGiJ5TascRAIbiQQLZI72njJ/e/4q1j7aN43BGuCsxYfIcw/v5v9c+HKibxBjvhC78gzrWiNEMcQQKKWBjo4q9abjnjV9XHvTen5083ruf3gru/aHjI9uk5hH0BD0JnrQCywGxMPCbrjmhif4xvfuxyUJ0cs+6yQwVCuWS89/BQt6AkNDHue0s3em0uT2kqFUa2NLn+f7//Ebrrx2HbfcsZEQffE7cDiXdxGJRBW2FQWOQC2FJ7YaPvgPtyAmItEik7ZEWgwRax0hBM5/z8t5ySk9bN1eJ0nT4hX1Qnp64oJIoK2WkJbKPPToMN/999V8+9q1PPZEfyGtyVc+ESHGQD6uZl8bwykHbwQOkWp7Jx/75M9Yv3lHsU7VVK3OgnMlfGjypnOO521/eAx9A0Mk6fgIH2113u9baDR4gbaaoZy0cdeafr763bu55scPMzzSyG+b1kxEZ/+U0kbFbUmBQ4j0dLTxg589xrd++GBR907dypFvB5px7IpePvXe0xkbGkVsytS7Cyp7vxVCCJZqydBTrXLX2gG+ePkdXHP9OprN/CaaJI4Y4j4bE5VWE1iEJHFsG874yD/dNn5o7/XuHg+qpYTPffQsOmuWHaOexGWY6LTLd1rK5i180Qs2FXq7Kzy6oc6HrriTy69ZTb3RBAyJs4QoxV5SMyVvPj8bY/I2jP0d9fR0nnMA3mM/R27t3k02c6XHARPYCDRjYFFXhb+96C4eebw/n6gQ/BSXnsnT6xA47y9fzFmnLGLzwBAll4CovNO/b3pihK7ONobGPJ/7xkN8/hu/ZMv2ESBvSY5B8DPeIJUPhRRc3v87PgRJ9pGNP9PnB+I99uf5LCYyB0xgT6SjVuX21QP836tWF5uJhUnvRQJFo5XnpWcu53+/+XlsGxwmdammzfshkA+RSslSrVb50c82ceEX7+Deh7bkv/xiPe1Za0k2BiMWmwiXfOzVrDi0jUYWDvoRV7u1NkShVnHc/8gO3vfJnyBYxMzc3PQDIHCRwonFWMf5n7+DetMXi7FPXvvmuwFGujrKfOa8l0BoEnEH447kMx/1iEQiEhwLusqsf9Jz4QW/4MprH5gQN0TBx9ltQzBF74CVhDNPaOf4o7oYbQRsC2VOIQodtYRSKc8oZ/p8HxAfQsjo7q7wrX/7DTfe9jiJdXtp1dxbw1XkI28/k+Of28m2/hFSZ2d0HOnBWvOGYKikKdX2hKuv28BHP7uK9ZsHJ1qV/QEdGiUIkZHRwOCIZ7ThscbsdTLQniXsVBN9mKLcnUZJ+pTXm+r9d31u9vL9TnZsPAKLwOiYL7YmGG8VmCc1sIghTQzb++HTX7oTY0CI05L3ZWccxp/+wfMYGBghcbqS5LRKFR/o6qixeaDBu/9+FVf+4AHAkrqELPhn7fuy1uCKv62217KzZuLmOe9qYB89PV1tfPLS+1n3xMA+uo1skV4ZamXHx//mRQQzqrOLplNrCRChd2EbN93Wx199/CbWbegvtp6RZ1VeZb41Ypnxi0qolEs8+ps6X7rqVxhjpqx7IWJsSggZ73jL8zn9hDb6tuvk/Ok0lCQO2jrKfOHytXzks7fS9J4kcXgf9ASpwPtd9uQfYqS9VuVDV9xG/2C9iL4yRZrlCDHjmCMW8jdvOY7BHRFSixGtfCfNcEKkreJoZI53fPQ2rvz+/fnQR2vxXs/awc4szOHJo2WQSK1a4Z4HBvjn76+ZRvRloqP/795xBt0d0IweBwg61WhvZF7oaSuzcVvk99/1Y678/v0kLilKlyKnVjQC72/4FWMwwVAqw8WXP0C9kRVbe04+wsdZQwiBs886kt9/1TK2D9XzRekEtN93L5HXR3q7K9y5egd/ct5PeGzjQJEya62rAj8TfY3knddtljvvG+Jfr38Iay1xilU2xpvfK6WED77jDEKIGJ2gMGl1En1k4YIq1964mXM//B8MDdZJXFLIu+sSroqm0PubQIvN10xKqlz6zftoZr7oOprc3sQlxCi8+Zzncdrx3QyNjekE/UmIPrJoQRtX/OA3vPk91zI0WMdai59oZVZ5VeBncoFFob2WcPsDW/nhTx/Ja98pBg5YDD4Gejur/NWfnMjwWB1ndbzVXtPmEOnt6eBL31nDOz90AyFKMSQ17hGjFRX46aZ4IrhShcv+eS11H7B26kvK2nyf3z9/44k857A26o2A0ex5L/IGehfUuPTbq3nvhTcju8zVVVTgGaOtknD/QwP88KcPY4yd8gIzJt9RYcnidv7kD45hcLiB09z5KWQhsHBBG1/5zjre/6lb8lE9IrqKozJzAo83OiU1x9e/t4ZG5rHWIFOMorI2j9jnvuF4Dl9Yoplp9H1K5PWRhT01vvfDJ3j3hTdNZCwqrwIz2Ao9fkE9/kSTq697JD82RbeRNflspKWL2vjjc45hYMSTaPTdrZb1Hrq7K9zwi228/aPX5xPjBdRdZcYjcIhgbMJ3//1hHls/kNdnUyy34axDBM79w5NZsqhMw3td2moXooeutgr3PDzIn513HWPN/PxEtVeZnRo4n6R8zwMbi0lTU7+pj57FPZ288bVHMjRS19p31zMZhXLFsmmgzp+99ydsGxwrWptVXmW2BDZgxGPMvvshTVHHvel1R7NsaY1mM2rtW6TNEYMzhkjKX/zdzTyyvp/EqbzKbAssxerMsu/F2WMUOtsrvOV1K6mPNDFW7YV8a5MQM7o6anz4n27n5jsfJ0kdQScUKbOfQk/zDW2+P+prfvtInndkjbF6aLkJ3pORxciizja+8q8P85WrV5MkjuDjPksSRQU+MBGGPBV01vBHr1tJ3WcqL/n48RCgo5Zw99ohPvSZX+Q3uhCLbjidVaTMAYGdy1ueX3DyMk4/eREjo01syzdeCREhtcJYBn/1sRuLnREsQXRKoDJnBDYT/ZdvPOcYyqmfcpBHC1W+kEU6Omuc/4XV3L1mC4krE0ULX2UOCWyNEGJgyaIOzj5rGaPDMe8LNq0dYXwwdHdWuPbmjXzlW/fky+2GTNcBU+aWwMbl81Rf88oVLFtULQZutHbXiAiUEugfEj74mVuJEpEoRN1tUZlrAscQsdby+rMPp5k1sEYHboQY6ewo8Zn/dy+PPL49j7460kqZawLnXUdw6nGHctpxvQyPZS09Yd+Qr9jfWUtZdc8OvvKte7HWTblqiaI8awKP9xS95lWH01YuIS3esCpisEQijo9fvCrfL4iokxSUuSewwRCiUCknnP2SJdQbGca29pWaxXyP5G//6HFuvmtDvqCfDpVU5qLAtlhZ8oyTDmXlkQsZa9SL+rcFW1kl3xOn7BxbhjL+6bK7MEa3jFHmrMBmIn/+ry87klJJiDIubytetoYQhK6OhG98dw2PbujH7WPVEkV51gQ2QPCRSjnh5S84hEY9a+GJC4LgKaeO9ZubXHZVvoNCRBuulDkqcL4jm3DqcYdy9BHd1OuttTfs7v46fIT29jJfv3oNm7YNF3N89SJU5moKXcj68hcupVQWWjlTjAjV1LDxyQZf+96D+VrZUddwVuawwDFGrDW87IxDyJqBVp61H2Ogo1blqh+sY/O2kXy3Cu03UuaqwNbkgzdWLO/i2Of0Um9k2BbtPhKg5Cxbd3i+cc0Du0RfRZmjAo+PlDzjpKV0d0G+Zl1rDr+KQehoT/nRTRv49RMDOOM0+ipzW+Dx6/OsMw7BSD5pvWVPshEameXyax7arW1AUeagwKZY8znfbfC05y2m0RhfNqf1JA4RarWUO1ZvZdW9T0zsRqEoc1RgKSKMsPLIHo5YXqGRNbDGtWT1KyIk5YSrr32UEAOuWBNMUeZsCm2Lzt7nH7+YjraEECytuDSMAKXUsXlzg2tvfLyIyCqvMtdr4CLCnHJ8b74VCK059jkGaK85brp9I5v6BidW5FSUOS1wCBHnLCes7KWZ+ZYdfZWvJ2n5txsey59r45Uy1wW2xiDAssVtrFheptGMLTn+WQTKJcP6jQ1uvmNTHpG17UqZ6wKbIsw894gFdHeU8SG2ZK9JjEK1WmLVrzayfXAUZxNNn5X5IHD+8fhjFlBKWnvAghj46a2bMFDsGaUoc1zg8Shz3HO7kRhac96+QJrAtv7ALXdtQtDNyZR5InCIgjWGFYd3kvlW3HXQIJLPgX7wkQEef3JHvqGbaAGszHGBx+vfhd1Vlh/SQTML2BYc/yxRKKUlfnHPk4jIRL+4osxxgfOPSxfXWNjl8CFf1K7F9MWYBB88t/9qy8QxRZk3EfjwJT1UKikxSuttnSJCmhi29Gc8+NDWIiLrhabMB4GLjysOayNxeYNWq0XgKFAuw6OPj7Jp6ygYo1MHlfkhsBSp4mFL2xCJhdKtJ3CapKxd10eQiNMdZJR5I3ARaJYc0k2MUtTErRZ9BDGw+qFtRVaiDVjKPBE4l9awpLeEDxGxseW2ybTGkGXC2keHdrupKcqcFni8Aau9rczCrhTvZeJY68ReSJxlx1CTxzbuKARWg5X5IHCRKna3V2hvLxNjxIhtqT2A8xFYhs3bGjzZN7pbu4CizO0Uugi2C7oSqlVHDNJ6o7BESFLLpi1jNLIMY52m0Mp8ENhMpMvdnTXKJduSi7iL5Cn0+ieHJuphRZknKXROZ0dKak1Lpo6CYLBs3DJWnFwdwaHMC4FlwuCerjLW0pKjB/N1Nw2bt47kZ6VVt1FV5mENXNDeVsEUq3K0nsEGHyN924sGLC2AlXkncM209Mn0AXYMNorEJKITGZT5IXBxnbZXUkRiS45AMhayLDIwHGbr/qgosyPweNJcSt1ENXiwIEWTnEjROCdSLJdb/BGKCQuGZjMy1sgmvk5RZpNk5sJP8YKpnSFpJnuyq1bFjUL252tlr/9l9lLP7no8/xgmNmgzRrAYMGCsIDiczUeOxvHlJ7UGVuaNwMW1aq3gQyAEyLe1nsz34uIf/2JjJh4bDMYw8RG7++cbU/y/GXfNPOXxztfIZdzZJZu/j5jdk3wp/hlveJIiwiIQRAgRYjAIkRiFGC1BIiEIwUP0AUQYGRWajbDHbUFFVua4wOOXaE9nhe6eKsYanM0HeIwHIiMGJE8s40TqaYiSt/eMp6gxQggBHyPRR7wIIUQk5o1E3keCF7Lgi8eQBYP3gs8i9eDJfMBnkcw3yTLIMmj6QJZFmlmknnlCFmlmhoYXsiySZZ5m5smyQNN7GlnAZ0Izi3gf888JoXhtaPp8EfsQIlnx0fvA8EgT0HWwdl4XNs+WhFacnLbbzy0zXF3OnMCS/6J+/ItNbN+RMTCYEXykETzNZsRngcx7fBZpNKHuPd57sizSyISQeZpeaHpD8ELTe7LgCT7mwvhICAYfIiFKHvlCIIoQvBB2S1c14s0NxtOiiDWCMbJb5tQSZ8CQ70wyS3MCZkzgGCMWx1Xfv5+rvn8gLxAz8TBvSDNFGm12S5knPl3YJXUfV33XWlr2UkfLlOW07Fmb6/1jt/NhMISQ0oyWLMZ8iOmukWjPSsNM0kAhkzVYTNGoIey9TXXP+mmy95BJXo8pvqddjkWBZjSEODuLW8xgQDcYBGPN7mOAd53UL3Yin5C9/cSyt2/GTCKQPDUDKH6andX05NHYaLw+gFHIcPih7ZRSSxxfZslMU5an83w2XvNpPh9flbTeCKx/cnguC6woyrxtxFKUqZhIm1u1kJDZGVqrEVhR5vONUU+BoqjAiqKowIqiqMCKogIriqICK4qiAiuKogIrigqsKIoKrCiKCqwoKrCiKCqwoigqsKIoKrCiqMCKosxZ/hO8eRKFSvCDQwAAAABJRU5ErkJggg==") center/76% no-repeat;
+    color:transparent;font-size:0;line-height:0;
+    box-shadow:0 6px 18px -6px rgba(224,192,88,.4), inset 0 0 0 1px rgba(224,192,88,.16);
+  }
+  .logo .txt{line-height:1}
+  .logo .txt strong{font-family:var(--sans);font-weight:700;font-size:1.2rem;letter-spacing:.085em;color:var(--ink);text-transform:uppercase}
+  .logo .txt span{display:block;font-size:.6rem;letter-spacing:.34em;color:var(--muted);text-transform:uppercase;margin-top:4px}
+  .nav-links{display:flex;align-items:center;gap:34px}
+  .nav-links a.l{font-size:.95rem;color:var(--ink-soft);transition:color .2s;font-weight:500}
+  .nav-links a.l:hover{color:var(--gold)}
+  .nav-cta{display:flex;align-items:center;gap:14px}
+  .burger{display:none;background:none;border:none;cursor:pointer;flex-direction:column;gap:5px;padding:8px}
+  .burger span{width:24px;height:2px;background:var(--ink);border-radius:2px;transition:.3s}
+  @media(max-width:920px){
+    .nav-links{display:none}
+    .burger{display:flex}
+    .mobile-menu{display:flex}
+  }
+  .mobile-menu{
+    display:none;position:fixed;inset:0;z-index:55;background:rgba(35,40,45,.98);backdrop-filter:blur(8px);
+    flex-direction:column;align-items:center;justify-content:center;gap:30px;
+    opacity:0;pointer-events:none;transition:opacity .3s;
+  }
+  .mobile-menu.open{opacity:1;pointer-events:all}
+  .mobile-menu a{font-family:var(--display);font-size:1.6rem;color:var(--ink)}
+  .mobile-menu .close{position:absolute;top:26px;right:26px;font-size:2rem;color:var(--muted);background:none;border:none;cursor:pointer}
+
+  /* ===================== HERO ===================== */
+  .hero{padding-top:clamp(70px,9vw,110px);padding-bottom:clamp(60px,8vw,90px);position:relative;overflow:hidden}
+  .hero::before{
+    content:"";position:absolute;top:-200px;left:50%;transform:translateX(-50%);
+    width:1100px;height:760px;
+    background:radial-gradient(ellipse at center, rgba(192,140,79,.22), transparent 62%);
+    filter:blur(20px);pointer-events:none;z-index:0;
+  }
+  .hero::after{
+    content:"";position:absolute;inset:0;z-index:0;pointer-events:none;opacity:.5;
+    background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);
+    background-size:60px 60px;
+    -webkit-mask-image:radial-gradient(ellipse 70% 60% at 50% 30%,#000,transparent 75%);
+            mask-image:radial-gradient(ellipse 70% 60% at 50% 30%,#000,transparent 75%);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:54px;align-items:center;position:relative;z-index:2}
+  @media(max-width:980px){.hero-grid{grid-template-columns:1fr;gap:44px}}
+  .badge{
+    display:inline-flex;align-items:center;gap:9px;
+    background:rgba(255,255,255,.04);border:1px solid var(--line-strong);
+    padding:.45rem 1rem;border-radius:999px;font-size:.82rem;color:var(--ink-soft);font-weight:500;
+  }
+  .badge .dot{width:8px;height:8px;border-radius:50%;background:var(--st-green);box-shadow:0 0 0 4px rgba(31,168,90,.18);animation:pulse 2.4s infinite}
+  @keyframes pulse{0%,100%{opacity:1}50%{opacity:.45}}
+  .hero h1{font-size:clamp(2.7rem,6.2vw,4.5rem);margin:26px 0 0}
+  .hero h1 .soft{color:var(--gold);font-style:italic;font-weight:500}
+  .hero .lede{color:var(--ink-soft);font-size:1.22rem;max-width:520px;margin:26px 0 34px;line-height:1.62}
+  .hero .cta-row{display:flex;gap:16px;flex-wrap:wrap;align-items:center}
+  .hero .trust{display:flex;gap:22px;flex-wrap:wrap;margin-top:26px}
+  .hero .trust .t{display:flex;align-items:center;gap:8px;font-size:.92rem;color:var(--muted)}
+  .check{flex:none;width:20px;height:20px;border-radius:50%;background:rgba(192,140,79,.16);display:grid;place-items:center;color:var(--gold);font-size:.7rem;border:1px solid rgba(192,140,79,.35)}
+
+  /* hero product visual */
+  .hero-visual{position:relative}
+  .hero-card{
+    background:linear-gradient(160deg,var(--panel),var(--bg-2));
+    border:1px solid var(--line-strong);border-radius:16px;padding:0;overflow:hidden;
+    box-shadow:var(--shadow);position:relative;z-index:2;
+  }
+  .float-chip{
+    position:absolute;background:var(--panel-2);border:1px solid var(--line-strong);
+    border-radius:14px;padding:.7rem .9rem;box-shadow:var(--shadow);z-index:3;font-size:.82rem;
+    display:flex;align-items:center;gap:10px;
+  }
+  .float-chip .ic{width:30px;height:30px;border-radius:8px;display:grid;place-items:center;font-size:.95rem}
+  .float-chip small{display:block;color:var(--muted);font-size:.7rem}
+  .float-chip b{color:var(--ink);font-size:.95rem}
+  .chip-a{top:-26px;right:-10px;animation:floatY 5s ease-in-out infinite}
+  .chip-b{bottom:-26px;left:-22px;animation:floatY 5.6s ease-in-out infinite .8s}
+  @keyframes floatY{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+  @media(max-width:520px){.float-chip{display:none}}
+
+  /* ===================== AVAILABILITY GRID (real Hotelera view) ===================== */
+  .avail{font-size:.8rem}
+  .avail-top{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:14px}
+  .avail-top b{font-family:var(--sans);font-weight:700;color:var(--ink);font-size:.98rem;display:block;line-height:1.2}
+  .avail-top small{color:var(--muted-2);font-size:.72rem}
+  .avail-top .range{font-size:.7rem;color:var(--ink-soft);background:rgba(255,255,255,.05);border:1px solid var(--line);padding:.32rem .6rem;border-radius:8px;white-space:nowrap;display:flex;align-items:center;gap:6px}
+  .avail-top .range::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--st-green);animation:pulse 2s infinite}
+  .avail-legend{display:flex;flex-wrap:wrap;gap:7px 14px;margin-bottom:16px}
+  .avail-legend .lg{display:flex;align-items:center;gap:6px;font-size:.72rem;color:var(--muted);background:rgba(255,255,255,.03);border:1px solid var(--line);padding:.22rem .55rem;border-radius:999px}
+  .avail-legend .lg i{width:9px;height:9px;border-radius:3px;flex:none}
+  .avail-legend .lg b{color:var(--muted-2);font-weight:600}
+  .i-g{background:var(--st-green)}
+  .i-r{background:var(--st-red)}
+  .i-y{background:var(--st-yellow)}
+  .i-n{background:var(--st-navy);border:1px solid rgba(255,255,255,.14)}
+  .avail-grid{display:flex;flex-direction:column;gap:4px;overflow-x:auto;padding-bottom:4px}
+  .avail-grid::-webkit-scrollbar{height:5px}
+  .ag-row{display:flex;align-items:center;gap:5px}
+  .ag-label{width:56px;flex:none;display:flex;flex-direction:column;line-height:1.12}
+  .ag-label b{color:var(--ink-soft);font-size:.74rem;font-weight:700}
+  .ag-label small{color:var(--muted-2);font-size:.6rem}
+  .ag-track{display:flex;gap:3px}
+  .ag-day{width:17px;flex:none;text-align:center;line-height:1.05}
+  .ag-day .wd{font-size:.5rem;color:var(--muted-2);display:block;text-transform:uppercase;letter-spacing:.02em}
+  .ag-day .dn{font-size:.64rem;color:var(--muted);font-weight:600}
+  .ag-day.today .dn{color:#2a2f35;background:var(--gold);border-radius:50%;width:16px;height:16px;line-height:16px;display:inline-block;font-weight:700}
+  .c{width:17px;height:15px;border-radius:4px;flex:none;background:rgba(255,255,255,.05)}
+  .c.g{background:var(--st-green)}
+  .c.r{background:var(--st-red)}
+  .c.y{background:var(--st-yellow)}
+  .c.n{background:var(--st-navy);border:1px solid rgba(255,255,255,.06)}
+
+  /* ===================== LOGOS / SOCIAL STRIP ===================== */
+  .strip{padding:46px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--bg-2)}
+  .strip p{text-align:center;color:var(--muted-2);font-size:.82rem;letter-spacing:.18em;text-transform:uppercase;margin-bottom:26px;font-weight:600}
+  .strip-items{display:flex;justify-content:center;gap:clamp(28px,6vw,72px);flex-wrap:wrap;align-items:center}
+  .strip-items .si{display:flex;align-items:center;gap:11px;color:var(--ink-soft);font-weight:600;font-size:1.02rem;opacity:.85}
+  .strip-items .si .ic{font-size:1.3rem}
+
+  /* ===================== PROBLEM ===================== */
+  .prob-bg{background:var(--bg-2)}
+  .cards-4{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+  @media(max-width:1000px){.cards-4{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:560px){.cards-4{grid-template-columns:1fr}}
+  .pcard{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:28px;
+    transition:transform .3s, border-color .3s, box-shadow .3s;
+  }
+  .pcard:hover{transform:translateY(-6px);border-color:var(--line-strong);box-shadow:var(--shadow)}
+  .pcard .ic{
+    width:46px;height:46px;border-radius:12px;background:rgba(255,255,255,.05);
+    display:grid;place-items:center;font-size:1.35rem;margin-bottom:18px;border:1px solid var(--line)
+  }
+  .pcard h3{font-family:var(--sans);font-weight:700;font-size:1.12rem;color:var(--ink);margin-bottom:10px;letter-spacing:0}
+  .pcard p{color:var(--muted);font-size:.95rem;line-height:1.6}
+  .insight{
+    margin-top:36px;background:linear-gradient(120deg,rgba(192,140,79,.12),rgba(192,140,79,.04));
+    border:1px solid rgba(192,140,79,.28);border-left:4px solid var(--gold);
+    border-radius:var(--radius);padding:28px 32px;font-size:1.15rem;color:var(--ink-soft);line-height:1.6;
+  }
+  .insight b{color:var(--gold);font-weight:600}
+
+  /* ===================== SOLUTION 3 PILLARS ===================== */
+  .pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+  @media(max-width:900px){.pillars{grid-template-columns:1fr}}
+  .pillar{
+    background:linear-gradient(160deg,var(--card),var(--bg-2));
+    border:1px solid var(--line);border-radius:var(--radius);padding:34px 30px;position:relative;
+    transition:transform .3s, border-color .3s;
+  }
+  .pillar:hover{transform:translateY(-6px);border-color:var(--gold-soft)}
+  .pillar .num{
+    position:absolute;top:-16px;left:30px;width:34px;height:34px;border-radius:50%;
+    background:linear-gradient(135deg,var(--bronze),var(--bronze-2));color:#fff;
+    display:grid;place-items:center;font-weight:700;font-size:.95rem;box-shadow:0 8px 18px -6px rgba(192,140,79,.6)
+  }
+  .pillar h3{font-family:var(--sans);font-weight:700;font-size:1.3rem;color:var(--ink);margin:10px 0 12px;letter-spacing:0}
+  .pillar p{color:var(--muted);font-size:1rem}
+
+  /* ===================== FEATURE ROWS ===================== */
+  .featrow{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;margin-bottom:clamp(70px,9vw,120px)}
+  .featrow:last-child{margin-bottom:0}
+  .featrow.flip .ft-text{order:2}
+  @media(max-width:920px){
+    .featrow,.featrow.flip{grid-template-columns:1fr;gap:36px}
+    .featrow.flip .ft-text{order:0}
+  }
+  .ft-text h3{font-size:clamp(1.8rem,3.3vw,2.5rem);margin:14px 0 18px;color:var(--ink)}
+  .ft-text p{color:var(--muted);font-size:1.1rem;margin-bottom:24px;line-height:1.65}
+  .ft-list{list-style:none;display:flex;flex-direction:column;gap:13px}
+  .ft-list li{display:flex;align-items:flex-start;gap:12px;color:var(--ink-soft);font-size:1rem}
+  .ft-list li .ck{flex:none;margin-top:2px;width:22px;height:22px;border-radius:6px;background:rgba(192,140,79,.16);border:1px solid rgba(192,140,79,.4);display:grid;place-items:center;color:var(--gold);font-size:.72rem;font-weight:700}
+
+  .mock{
+    background:linear-gradient(160deg,var(--panel),var(--bg-2));
+    border:1px solid var(--line-strong);border-radius:20px;padding:22px;box-shadow:var(--shadow);
+  }
+  .mock-title{display:flex;align-items:center;gap:8px;font-size:.9rem;font-weight:600;color:var(--ink-soft);margin-bottom:16px}
+  .mock-title .pill{margin-left:auto;font-size:.7rem;color:var(--muted);font-weight:500}
+
+  /* DRE mock */
+  .dre-row{display:flex;align-items:center;justify-content:space-between;padding:13px 16px;border-radius:10px;background:rgba(255,255,255,.025);margin-bottom:8px;font-size:.95rem}
+  .dre-row .lbl{color:var(--ink-soft)}
+  .dre-row .val{font-weight:700;font-variant-numeric:tabular-nums}
+  .dre-row.pos .val{color:var(--green)}
+  .dre-row.neg .val{color:var(--red)}
+  .dre-row.total{background:rgba(192,140,79,.1);border:1px solid rgba(192,140,79,.25)}
+  .dre-row.total .lbl{color:var(--ink);font-weight:600}
+  .dre-row.total .val{color:var(--gold);font-size:1.05rem}
+  .dre-foot{margin-top:12px;font-size:.82rem;color:var(--green);display:flex;align-items:center;gap:8px;background:rgba(109,191,143,.08);padding:10px 14px;border-radius:9px}
+
+  /* faturas mock */
+  .inv{display:flex;align-items:center;gap:14px;padding:13px 14px;border-radius:11px;background:rgba(255,255,255,.025);margin-bottom:9px}
+  .inv .info{flex:1;min-width:0}
+  .inv .info b{display:block;color:var(--ink);font-size:.92rem;font-weight:600}
+  .inv .info small{color:var(--muted-2);font-size:.78rem}
+  .inv .amt{font-weight:700;font-variant-numeric:tabular-nums;color:var(--ink-soft);font-size:.95rem}
+  .tag{font-size:.7rem;font-weight:700;padding:.25rem .6rem;border-radius:999px;white-space:nowrap}
+  .tag.pago{background:rgba(109,191,143,.16);color:var(--green)}
+  .tag.aberto{background:rgba(224,170,91,.16);color:var(--amber)}
+  .tag.venc{background:rgba(217,128,115,.16);color:var(--red)}
+  .inv-foot{margin-top:12px;font-size:.82rem;color:var(--gold);background:rgba(192,140,79,.08);padding:10px 14px;border-radius:9px;display:flex;align-items:center;gap:8px}
+
+  /* permissions mock */
+  table.perm{width:100%;border-collapse:collapse;font-size:.88rem}
+  table.perm th{text-align:left;color:var(--muted-2);font-weight:600;font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;padding:8px 10px;border-bottom:1px solid var(--line)}
+  table.perm th.c{text-align:center}
+  table.perm td{padding:11px 10px;border-bottom:1px solid var(--line);color:var(--ink-soft)}
+  table.perm td.c{text-align:center}
+  table.perm .yes{color:var(--green);font-weight:700}
+  table.perm .no{color:var(--muted-2)}
+  table.perm tr:last-child td{border-bottom:none}
+
+  /* ===================== HOW IT WORKS ===================== */
+  .how-bg{background:var(--bg-2)}
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;counter-reset:s}
+  @media(max-width:880px){.steps{grid-template-columns:1fr;gap:24px}}
+  .step{position:relative;padding-top:14px}
+  .step .big{font-family:var(--display);font-size:3.4rem;font-weight:600;color:transparent;-webkit-text-stroke:1.4px rgba(192,140,79,.55);line-height:1;display:block;margin-bottom:14px}
+  .step h3{font-family:var(--sans);font-weight:700;font-size:1.2rem;color:var(--ink);margin-bottom:8px;letter-spacing:0}
+  .step h3 .est{font-weight:500;color:var(--gold);font-size:.85rem;margin-left:8px}
+  .step p{color:var(--muted);font-size:.96rem}
+  .step b{color:var(--ink-soft)}
+
+  /* ===================== STATS ===================== */
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+  @media(max-width:780px){.stats{grid-template-columns:repeat(2,1fr)}}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:30px 26px;text-align:center;transition:transform .3s,border-color .3s}
+  .stat:hover{transform:translateY(-6px);border-color:var(--gold-soft)}
+  .stat .n{font-family:var(--display);font-size:clamp(2.6rem,5vw,3.4rem);font-weight:600;color:var(--gold);line-height:1}
+  .stat .n .u{font-size:1.1rem;color:var(--ink-soft);font-family:var(--sans);font-weight:600}
+  .stat p{color:var(--muted);font-size:.9rem;margin-top:12px}
+
+  /* ===================== CASES ===================== */
+  .cases-bg{background:var(--bg-2)}
+  .cases{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+  @media(max-width:900px){.cases{grid-template-columns:1fr}}
+  .case{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:30px;transition:transform .3s,border-color .3s}
+  .case:hover{transform:translateY(-6px);border-color:var(--gold-soft)}
+  .case p{color:var(--muted);font-size:1rem;margin-bottom:24px}
+  .case p mark{background:rgba(192,140,79,.18);color:var(--gold);padding:1px 5px;border-radius:4px}
+  .case .who{display:flex;align-items:center;gap:14px}
+  .case .av{width:46px;height:46px;border-radius:12px;flex:none;display:grid;place-items:center;font-weight:700;color:#2a2f35;font-family:var(--display);background:linear-gradient(140deg,var(--gold),#c79b54)}
+  .case .who b{display:block;color:var(--ink);font-size:1rem}
+  .case .who small{color:var(--muted-2);font-size:.82rem}
+
+  /* ===================== COMPARE ===================== */
+  .cmp-wrap{overflow-x:auto;border-radius:var(--radius);border:1px solid var(--line-strong);box-shadow:var(--shadow)}
+  table.cmp{width:100%;border-collapse:collapse;min-width:680px;background:var(--panel)}
+  table.cmp thead th{padding:22px 22px;text-align:left;font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted-2);font-weight:700;border-bottom:1px solid var(--line-strong)}
+  table.cmp thead th.hot{color:var(--gold);background:rgba(192,140,79,.08)}
+  table.cmp tbody th{text-align:left;padding:17px 22px;font-weight:600;color:var(--ink-soft);font-size:.95rem;border-bottom:1px solid var(--line)}
+  table.cmp tbody td{padding:17px 22px;color:var(--muted);font-size:.95rem;border-bottom:1px solid var(--line)}
+  table.cmp tbody td.hot{color:var(--ink);font-weight:600;background:rgba(192,140,79,.06)}
+  table.cmp tbody tr:last-child th,table.cmp tbody tr:last-child td{border-bottom:none}
+
+  /* ===================== PRICING ===================== */
+  .pricing-bg{background:var(--bg-2)}
+  .plans{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;align-items:stretch}
+  @media(max-width:1080px){.plans{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:560px){.plans{grid-template-columns:1fr}}
+  .plan{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:30px 26px;
+    display:flex;flex-direction:column;position:relative;transition:transform .3s,border-color .3s,box-shadow .3s;
+  }
+  .plan:hover{transform:translateY(-6px);border-color:var(--line-strong)}
+  .plan.feat{border-color:var(--gold-soft);box-shadow:0 24px 60px -24px rgba(192,140,79,.5);background:linear-gradient(170deg,#373d44,var(--card))}
+  .plan .tier{font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted-2);font-weight:700}
+  .plan .badge-top{
+    position:absolute;top:-13px;left:50%;transform:translateX(-50%);
+    background:linear-gradient(135deg,var(--bronze),var(--bronze-2));color:#fff;
+    font-size:.68rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;
+    padding:.35rem 1rem;border-radius:999px;box-shadow:0 8px 18px -6px rgba(192,140,79,.6);white-space:nowrap
+  }
+  .plan .price{font-family:var(--display);font-size:2.5rem;font-weight:600;color:var(--ink);margin:14px 0 2px;line-height:1}
+  .plan .price .per{font-family:var(--sans);font-size:.95rem;color:var(--muted);font-weight:500}
+  .plan .for{color:var(--muted);font-size:.85rem;min-height:38px;margin-bottom:20px}
+  .plan ul{list-style:none;display:flex;flex-direction:column;gap:11px;margin-bottom:26px;flex:1}
+  .plan ul li{display:flex;align-items:flex-start;gap:10px;font-size:.92rem;color:var(--ink-soft)}
+  .plan ul li .ck{flex:none;margin-top:2px;color:var(--gold);font-weight:700;font-size:.85rem}
+  .plan ul li.off{color:var(--muted-2)}
+  .plan ul li.off .ck{color:var(--muted-2)}
+  .plan .btn{width:100%;justify-content:center}
+  .pricing-note{text-align:center;color:var(--muted);font-size:.92rem;margin-top:30px}
+  .pricing-note a{color:var(--gold);text-decoration:underline;text-underline-offset:3px}
+
+  .guarantee{
+    margin-top:46px;display:flex;align-items:center;gap:26px;
+    background:linear-gradient(120deg,rgba(192,140,79,.1),rgba(192,140,79,.03));
+    border:1px solid rgba(192,140,79,.28);border-radius:var(--radius);padding:28px 34px;
+  }
+  @media(max-width:640px){.guarantee{flex-direction:column;text-align:center}}
+  .guarantee .seal{
+    flex:none;width:64px;height:64px;border-radius:50%;background:linear-gradient(135deg,var(--bronze),var(--bronze-2));
+    display:grid;place-items:center;color:#fff;font-size:1.8rem;box-shadow:0 12px 26px -8px rgba(192,140,79,.7)
+  }
+  .guarantee h4{font-family:var(--sans);font-weight:700;font-size:1.15rem;color:var(--ink);margin-bottom:6px;letter-spacing:0}
+  .guarantee p{color:var(--muted);font-size:.96rem}
+  .guarantee b{color:var(--gold)}
+
+  /* ===================== FINAL CTA ===================== */
+  .final{position:relative;overflow:hidden;text-align:center}
+  .final::before{
+    content:"";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);
+    width:900px;height:600px;background:radial-gradient(ellipse,rgba(192,140,79,.2),transparent 65%);filter:blur(10px);z-index:0
+  }
+  .final-inner{position:relative;z-index:2;max-width:720px;margin:0 auto}
+  .final h2{font-size:clamp(2.3rem,5vw,3.6rem);margin-bottom:20px}
+  .final p{color:var(--ink-soft);font-size:1.2rem;margin-bottom:34px}
+  .final .trust{justify-content:center;margin-top:24px}
+
+  /* ===================== FOOTER ===================== */
+  footer{background:var(--bg-2);border-top:1px solid var(--line);padding:60px 0 34px}
+  .foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:40px;margin-bottom:46px}
+  @media(max-width:820px){.foot-grid{grid-template-columns:1fr 1fr}}
+  @media(max-width:520px){.foot-grid{grid-template-columns:1fr}}
+  .foot-brand p{color:var(--muted);font-size:.92rem;margin-top:16px;max-width:300px}
+  .foot-col h5{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted-2);font-weight:700;margin-bottom:16px}
+  .foot-col a{display:block;color:var(--ink-soft);font-size:.92rem;margin-bottom:11px;transition:color .2s}
+  .foot-col a:hover{color:var(--gold)}
+  .foot-bottom{border-top:1px solid var(--line);padding-top:26px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:var(--muted-2);font-size:.84rem}
+
+  /* ===== scroll offset for sticky nav ===== */
+  section[id]{scroll-margin-top:96px}
+
+  /* ===== MIGRATION ===== */
+  .mig-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+  @media(max-width:1000px){.mig-grid{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:560px){.mig-grid{grid-template-columns:1fr}}
+  .mig-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:28px;transition:transform .3s,border-color .3s,box-shadow .3s}
+  .mig-card:hover{transform:translateY(-6px);border-color:var(--gold-soft);box-shadow:var(--shadow)}
+  .mig-card .ic{width:48px;height:48px;border-radius:12px;background:rgba(192,140,79,.14);border:1px solid rgba(192,140,79,.3);display:grid;place-items:center;font-size:1.4rem;margin-bottom:16px}
+  .mig-card h3{font-family:var(--sans);font-weight:700;font-size:1.08rem;color:var(--ink);margin-bottom:9px;letter-spacing:0}
+  .mig-card p{color:var(--muted);font-size:.93rem;line-height:1.6}
+  .mig-foot{margin-top:30px;text-align:center;background:linear-gradient(120deg,rgba(192,140,79,.1),rgba(192,140,79,.03));border:1px solid rgba(192,140,79,.25);border-radius:var(--radius);padding:20px 28px;color:var(--ink-soft);font-size:1.04rem}
+  .mig-foot b{color:var(--gold)}
+
+  /* ===== FAQ ===== */
+  .faq-bg{background:var(--bg-2)}
+  .faq{display:flex;flex-direction:column;gap:12px}
+  .faq details{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:border-color .3s}
+  .faq details[open]{border-color:var(--gold-soft)}
+  .faq summary{list-style:none;cursor:pointer;padding:19px 24px;font-weight:600;color:var(--ink);font-size:1.04rem;display:flex;align-items:center;justify-content:space-between;gap:16px}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary .pl{flex:none;width:24px;height:24px;border-radius:7px;border:1px solid var(--line-strong);display:grid;place-items:center;color:var(--gold);transition:transform .3s;font-size:1.15rem;font-weight:400}
+  .faq details[open] summary .pl{transform:rotate(45deg)}
+  .faq .ans{padding:0 24px 22px;color:var(--muted);font-size:.97rem;line-height:1.66}
+  .faq-more{text-align:center;margin-top:28px;color:var(--muted)}
+  .faq-more a,.js-wa{color:var(--gold);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+
+  /* ===== BILLING TOGGLE ===== */
+  .billing-toggle{display:flex;justify-content:center;gap:6px;margin:-26px auto 46px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:5px;width:max-content}
+  .bt-opt{background:none;border:none;cursor:pointer;font-family:var(--sans);font-weight:600;font-size:.92rem;color:var(--muted);padding:.6rem 1.25rem;border-radius:999px;transition:.25s;display:flex;align-items:center;gap:8px}
+  .bt-opt.active{background:linear-gradient(135deg,var(--bronze),var(--bronze-2));color:#fff}
+  .bt-opt .save{font-size:.68rem;background:rgba(255,255,255,.22);padding:.12rem .45rem;border-radius:999px;font-weight:700}
+  .bt-opt:not(.active) .save{background:rgba(192,140,79,.18);color:var(--gold)}
+  .plan .bill{font-size:.73rem;color:var(--muted-2);margin:-2px 0 18px}
+
+  /* ===== CONTACT ===== */
+  .comecar{position:relative;overflow:hidden}
+  .comecar::before{content:"";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:900px;height:560px;background:radial-gradient(ellipse,rgba(192,140,79,.16),transparent 65%);filter:blur(10px);z-index:0}
+  .comecar-grid{position:relative;z-index:2;display:grid;grid-template-columns:1fr 1fr;gap:54px;align-items:center}
+  @media(max-width:920px){.comecar-grid{grid-template-columns:1fr;gap:38px}}
+  .comecar-copy h2{font-size:clamp(2rem,4vw,3rem);margin:14px 0 16px}
+  .comecar-copy p{color:var(--ink-soft);font-size:1.12rem;margin-bottom:22px}
+  .comecar-form{background:linear-gradient(160deg,var(--panel),var(--bg-2));border:1px solid var(--line-strong);border-radius:20px;padding:30px;box-shadow:var(--shadow)}
+  .cf-head{margin-bottom:14px}
+  .cf-head b{font-family:var(--sans);font-weight:700;font-size:1.3rem;color:var(--ink);display:block}
+  .cf-head span{color:var(--muted);font-size:.88rem}
+  .comecar-form label{display:block;font-size:.8rem;color:var(--ink-soft);font-weight:600;margin:13px 0 6px}
+  .comecar-form input,.comecar-form select{width:100%;background:rgba(255,255,255,.04);border:1px solid var(--line-strong);border-radius:10px;padding:.78rem .9rem;color:var(--ink);font-family:var(--sans);font-size:.95rem;transition:border-color .2s}
+  .comecar-form input::placeholder{color:var(--muted-2)}
+  .comecar-form input:focus,.comecar-form select:focus{outline:none;border-color:var(--gold-soft)}
+  .comecar-form select{appearance:none;-webkit-appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23969da4' stroke-width='2' fill='none'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 1rem center}
+  .comecar-form .btn{width:100%;justify-content:center;margin-top:20px;gap:.5rem}
+  .comecar-form .btn svg{width:20px;height:20px;fill:#fff}
+  .cf-note{font-size:.77rem;color:var(--muted-2);text-align:center;margin-top:12px}
+
+  /* ===== WHATSAPP FLOAT + MOBILE BAR ===== */
+  .wa-float{position:fixed;right:22px;bottom:24px;z-index:40;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 28px -6px rgba(37,211,102,.6);transition:transform .25s}
+  .wa-float:hover{transform:scale(1.08)}
+  .wa-float svg{width:30px;height:30px;fill:#fff}
+  .mobile-cta{display:none}
+  @media(max-width:720px){
+    .wa-float{display:none}
+    .mobile-cta{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:45;gap:10px;padding:10px 14px;background:rgba(20,23,26,.97);backdrop-filter:blur(10px);border-top:1px solid var(--line-strong)}
+    .mobile-cta .btn{flex:1;justify-content:center;padding:.85rem 1rem}
+    .mobile-cta .wa-btn{flex:none;width:50px;background:#25d366;border-radius:12px;display:grid;place-items:center}
+    .mobile-cta .wa-btn svg{width:24px;height:24px;fill:#fff}
+    body{padding-bottom:74px}
+  }
+
+  /* ===== WA ADMIN MODAL ===== */
+  .wa-admin{position:fixed;inset:0;z-index:70;background:rgba(12,13,16,.72);backdrop-filter:blur(6px);display:none;align-items:center;justify-content:center;padding:20px}
+  .wa-admin.open{display:flex}
+  .wa-admin-card{background:var(--panel);border:1px solid var(--line-strong);border-radius:18px;padding:30px;max-width:420px;width:100%;position:relative;box-shadow:var(--shadow)}
+  .wa-admin-card h4{font-family:var(--sans);font-weight:700;font-size:1.2rem;color:var(--ink);margin-bottom:8px}
+  .wa-admin-card>p{color:var(--muted);font-size:.9rem;margin-bottom:18px}
+  .wa-close{position:absolute;top:14px;right:18px;background:none;border:none;color:var(--muted);font-size:1.7rem;cursor:pointer;line-height:1}
+  .wa-current{background:rgba(37,211,102,.1);border:1px solid rgba(37,211,102,.3);border-radius:12px;padding:14px 16px;color:var(--ink-soft);font-size:.92rem;display:flex;align-items:center;gap:10px;margin-bottom:16px}
+  .wa-current .dotg{width:9px;height:9px;border-radius:50%;background:#25d366;flex:none}
+  .wa-current b{color:var(--ink)}
+  .wa-admin .btn{width:100%;justify-content:center}
+  .wa-admin label{display:block;font-size:.82rem;color:var(--ink-soft);font-weight:600;margin:4px 0 6px}
+  .wa-admin input{width:100%;background:rgba(255,255,255,.04);border:1px solid var(--line-strong);border-radius:10px;padding:.8rem .9rem;color:var(--ink);font-size:.95rem;margin-bottom:12px}
+  .wa-admin input:focus{outline:none;border-color:var(--gold-soft)}
+  .wa-err{color:var(--red);font-size:.82rem;margin-bottom:10px;min-height:2px}
+  .foot-admin{color:var(--muted-2);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+  .foot-admin:hover{color:var(--gold)}
+
+  /* ===== CORPORATE CONTRACTS ===== */
+  .excl-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(192,140,79,.15);border:1px solid rgba(192,140,79,.4);color:var(--gold);font-size:.72rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;padding:.38rem .85rem;border-radius:999px;margin-bottom:18px}
+  .excl-badge .dot{width:7px;height:7px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 3px rgba(226,196,102,.2)}
+  .inv-dash{background:linear-gradient(160deg,var(--panel),var(--bg-2));border:1px solid var(--line-strong);border-radius:22px;padding:24px;box-shadow:var(--shadow);margin-top:8px}
+  .idh{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:20px;flex-wrap:wrap}
+  .idh b{font-family:var(--sans);font-weight:700;color:var(--ink);font-size:1.05rem;display:block;line-height:1.2}
+  .idh small{color:var(--muted-2);font-size:.8rem}
+  .idh .newbtn{background:linear-gradient(135deg,var(--bronze),var(--bronze-2));color:#fff;font-weight:600;font-size:.85rem;padding:.6rem 1rem;border-radius:10px;white-space:nowrap}
+  .kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:18px}
+  @media(max-width:680px){.kpis{grid-template-columns:repeat(2,1fr)}}
+  .kpi{background:rgba(255,255,255,.025);border:1px solid var(--line);border-radius:13px;padding:16px;display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
+  .kpi .lbl{color:var(--muted);font-size:.74rem;display:block;margin-bottom:7px}
+  .kpi .val{font-family:var(--sans);font-weight:700;font-size:1.25rem;color:var(--ink);font-variant-numeric:tabular-nums;line-height:1;white-space:nowrap}
+  .kpi .ic{width:34px;height:34px;border-radius:9px;display:grid;place-items:center;font-size:.95rem;flex:none}
+  .ic-brown{background:#9a6c39;color:#fff}
+  .ic-green{background:#2faa5a;color:#fff}
+  .ic-amber{background:#dca23a;color:#fff}
+  .inv-search{display:flex;gap:10px;margin-bottom:18px;flex-wrap:wrap}
+  .inv-search .sb{flex:1;min-width:170px;background:rgba(255,255,255,.03);border:1px solid var(--line);border-radius:10px;padding:.62rem .9rem;color:var(--muted-2);font-size:.84rem}
+  .inv-search .ft{background:rgba(255,255,255,.03);border:1px solid var(--line);border-radius:10px;padding:.62rem .9rem;color:var(--ink-soft);font-size:.82rem;white-space:nowrap}
+  .ct-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  @media(max-width:760px){.ct-grid{grid-template-columns:1fr}}
+  .ct-card{background:rgba(255,255,255,.02);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+  .ct-head{padding:15px 18px;display:flex;justify-content:space-between;gap:12px;color:#fff}
+  .ct-head.brown{background:linear-gradient(120deg,#a9763d,#8a5f30)}
+  .ct-head.purple{background:linear-gradient(120deg,#a855f7,#8b3fd6)}
+  .ct-head .co{font-weight:700;font-size:.98rem}
+  .ct-head .meta{font-size:.71rem;opacity:.92;margin-top:4px;line-height:1.5}
+  .ct-head .rec{text-align:right;font-size:.73rem;opacity:.95;white-space:nowrap}
+  .ct-head .rec b{display:block;font-size:1rem;margin-top:3px}
+  .ct-body{padding:16px 18px}
+  .ct-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}
+  .pill-on{background:rgba(47,170,90,.16);color:var(--green);font-size:.74rem;font-weight:700;padding:.22rem .6rem;border-radius:999px;display:inline-flex;align-items:center;gap:6px}
+  .pill-on::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--green)}
+  .ct-total{text-align:right}
+  .ct-total small{color:var(--muted-2);font-size:.71rem;display:block}
+  .ct-total b{color:var(--ink);font-weight:700;font-variant-numeric:tabular-nums}
+  .ct-rows{display:flex;flex-direction:column;gap:8px;margin-bottom:16px}
+  .ct-rows .r{display:flex;align-items:center;gap:9px;font-size:.83rem;color:var(--ink-soft)}
+  .ct-rows .r .i{opacity:.65}
+  .ct-acts{display:grid;grid-template-columns:1fr auto auto;gap:8px}
+  .ct-acts .a{border-radius:9px;padding:.5rem .7rem;font-size:.8rem;font-weight:600;text-align:center}
+  .a-edit{background:rgba(255,255,255,.05);border:1px solid var(--line-strong);color:var(--ink-soft)}
+  .a-fat{background:#2faa5a;color:#fff}
+  .a-del{background:#e05a4f;color:#fff}
+  .contratos-benefits{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:36px}
+  @media(max-width:880px){.contratos-benefits{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:520px){.contratos-benefits{grid-template-columns:1fr}}
+  .cb{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;transition:transform .3s,border-color .3s}
+  .cb:hover{transform:translateY(-5px);border-color:var(--gold-soft)}
+  .cb .ic{font-size:1.3rem;margin-bottom:10px;display:block}
+  .cb h4{font-family:var(--sans);font-weight:700;font-size:1rem;color:var(--ink);margin-bottom:7px;letter-spacing:0}
+  .cb p{color:var(--muted);font-size:.88rem;line-height:1.55}
+
+  /* ===== LINE ICONS sizing/color ===== */
+  .pcard .ic,.mig-card .ic,.cb .ic{color:var(--gold)}
+  .pcard .ic svg,.mig-card .ic svg{width:24px;height:24px}
+  .cb .ic{line-height:0;margin-bottom:12px}
+  .cb .ic svg{width:26px;height:26px}
+  .ct-rows .r .i{color:var(--gold);opacity:.9;display:inline-flex;align-items:center}
+  .ct-rows .r .i svg{width:15px;height:15px}
+  .kpi .ic{color:#fff}
+  .kpi .ic svg{width:18px;height:18px}
+  .mock-title svg{width:17px;height:17px;color:var(--gold);flex:none}
+  .inv-search .sb{display:flex;align-items:center;gap:7px}
+  .inv-search .sb svg{width:15px;height:15px;color:var(--muted-2)}
+  .strip-items .si .ic{color:var(--gold);display:inline-flex;align-items:center}
+  .strip-items .si .ic svg{width:20px;height:20px}
+  .announce svg{width:14px;height:14px;vertical-align:-2px;margin-right:5px;color:var(--gold)}
+  .pricing-note svg{width:15px;height:15px;vertical-align:-3px;margin-right:4px;color:var(--gold)}
+  .mig-foot svg{width:18px;height:18px;vertical-align:-4px;margin-right:8px;color:var(--gold)}
+  .ct-acts .a{display:flex;align-items:center;justify-content:center;gap:5px}
+  .ct-acts .a svg{width:14px;height:14px}
+  .a-fat svg,.a-del svg{color:#fff}
+  .float-chip .ic svg{width:16px;height:16px}
+
+  /* ===== BROWSER FRAME ===== */
+  .frame-bar{display:flex;align-items:center;gap:7px;padding:11px 14px;background:rgba(255,255,255,.03);border-bottom:1px solid var(--line)}
+  .frame-bar i{width:11px;height:11px;border-radius:50%;flex:none;background:#4a525a}
+  .frame-bar i:nth-child(1){background:#e0645c}
+  .frame-bar i:nth-child(2){background:#e0b54a}
+  .frame-bar i:nth-child(3){background:#5cbf7d}
+  .frame-url{margin-left:12px;flex:1;background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:7px;padding:.32rem .7rem;font-size:.72rem;color:var(--muted-2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .frame-body{padding:22px}
+
+  /* ===== STATS GOLD BAND (contraste) ===== */
+  .stats-band{background:linear-gradient(135deg,#d0a056,#bb8340 55%,#a06e34);position:relative;overflow:hidden}
+  .stats-band::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 78% 18%,rgba(255,255,255,.2),transparent 60%);pointer-events:none}
+  .stats-band .wrap{position:relative;z-index:2}
+  .stats-band .eyebrow{color:#3a2a12}
+  .stats-band .section-head h2{color:#241c0f}
+  .stats-band .section-head h2 .accent{color:#fff}
+  .stats-band .section-head p{color:rgba(36,28,15,.8)}
+  .stats-band .stat{background:rgba(255,255,255,.13);border-color:rgba(255,255,255,.25)}
+  .stats-band .stat:hover{transform:translateY(-6px);border-color:rgba(255,255,255,.55)}
+  .stats-band .stat .n{color:#fff}
+  .stats-band .stat .n .u{color:rgba(255,255,255,.88)}
+  .stats-band .stat p{color:rgba(36,28,15,.85)}
+
+  /* ===== MOBILE MENU (sheet) + FLOATING MENU BUTTON ===== */
+  .mobile-menu{position:fixed;inset:0;z-index:65;background:rgba(20,23,26,.99);backdrop-filter:blur(12px);display:flex;flex-direction:column;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .3s,visibility .3s;overflow-y:auto;align-items:stretch;justify-content:flex-start;gap:0}
+  .mobile-menu.open{opacity:1;visibility:visible;pointer-events:all}
+  .mm-head{display:flex;align-items:center;justify-content:space-between;padding:18px 22px;border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(20,23,26,.96);backdrop-filter:blur(8px)}
+  .mm-head .t{font-family:var(--display);font-size:1.1rem;color:var(--ink);font-weight:600}
+  .mobile-menu .close{position:static;font-size:1.9rem;color:var(--muted);background:none;border:none;cursor:pointer;line-height:1;padding:0 4px}
+  .mm-list{display:flex;flex-direction:column;padding:12px 14px;gap:2px}
+  .mm-list a{display:flex;align-items:center;gap:14px;padding:15px 14px;border-radius:12px;color:var(--ink-soft);font-size:1.06rem;font-weight:500;font-family:var(--sans);transition:background .2s,color .2s}
+  .mm-list a:active,.mm-list a:hover{background:rgba(255,255,255,.05);color:var(--ink)}
+  .mm-list a .mi{width:24px;height:24px;color:var(--gold);flex:none;display:grid;place-items:center}
+  .mm-list a .mi svg{width:22px;height:22px}
+  .mm-list a.go{background:linear-gradient(135deg,var(--bronze),var(--bronze-2));color:#fff;margin-top:12px;justify-content:center;font-weight:600}
+  .mm-list a.go .mi{color:#fff;width:auto}
+  .mm-foot{margin:6px 14px 22px;padding:14px;border-radius:12px;border:1px solid var(--line);color:var(--ink-soft);font-size:.92rem;display:flex;align-items:center;gap:10px;cursor:pointer}
+  .mm-foot svg{width:22px;height:22px;fill:#25d366;flex:none}
+
+  .menu-fab{display:none}
+  @media(max-width:920px){
+    .burger{display:none!important}
+    .menu-fab{display:grid;place-items:center;position:fixed;left:18px;bottom:24px;z-index:46;width:54px;height:54px;border-radius:50%;background:linear-gradient(135deg,var(--bronze),var(--bronze-2));color:#fff;border:none;cursor:pointer;box-shadow:0 10px 26px -6px rgba(192,140,79,.6),inset 0 1px 0 rgba(255,255,255,.2)}
+    .menu-fab svg{width:24px;height:24px}
+  }
+  @media(max-width:720px){ .menu-fab{bottom:86px} }
+
+  /* ===== GIFT POPUP (estilo Adapta) ===== */
+  .gift-pop{position:fixed;inset:0;z-index:80;background:rgba(12,13,16,.74);backdrop-filter:blur(7px);display:flex;align-items:center;justify-content:center;padding:20px;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .35s,visibility .35s}
+  .gift-pop.open{opacity:1;visibility:visible;pointer-events:all}
+  .gift-card{position:relative;width:100%;max-width:466px;background:linear-gradient(170deg,#2d343b,#23282d);border:1px solid var(--line-strong);border-radius:24px;padding:24px 26px 26px;box-shadow:0 40px 90px -20px rgba(0,0,0,.7);transform:translateY(18px) scale(.97);transition:transform .4s cubic-bezier(.2,.8,.2,1);max-height:94vh;overflow-y:auto}
+  .gift-pop.open .gift-card{transform:none}
+  .gift-x{position:absolute;top:14px;right:15px;z-index:4;width:34px;height:34px;border-radius:50%;background:rgba(0,0,0,.4);border:1px solid var(--line);color:var(--ink-soft);font-size:1.3rem;line-height:1;cursor:pointer;display:grid;place-items:center;transition:.2s}
+  .gift-x:hover{color:#fff;border-color:var(--gold-soft);background:rgba(0,0,0,.6)}
+  .gift-visual{position:relative;margin:8px 6px 30px}
+  .gv-frame{border-radius:14px;overflow:hidden;border:1px solid var(--line-strong);box-shadow:0 20px 44px -18px rgba(0,0,0,.65)}
+  .gv-bar{display:flex;gap:6px;padding:9px 12px;background:rgba(0,0,0,.3);border-bottom:1px solid rgba(255,255,255,.06)}
+  .gv-bar i{width:9px;height:9px;border-radius:50%;background:#4a525a}
+  .gv-bar i:nth-child(1){background:#e0645c}.gv-bar i:nth-child(2){background:#e0b54a}.gv-bar i:nth-child(3){background:#5cbf7d}
+  .gv-body{padding:14px 15px;background:linear-gradient(150deg,rgba(226,196,102,.16),rgba(47,54,61,.4) 60%)}
+  .gv-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:11px}
+  .gv-top b{font-family:var(--sans);font-size:.8rem;color:var(--ink);font-weight:600}
+  .gv-top span{font-size:.64rem;color:var(--muted-2)}
+  .gv-cal{display:grid;grid-template-columns:repeat(10,1fr);gap:5px}
+  .gv-cal i{height:13px;border-radius:3px;background:rgba(31,168,90,.55)}
+  .gv-cal i.r{background:rgba(232,66,60,.6)}.gv-cal i.y{background:rgba(242,194,0,.6)}.gv-cal i.n{background:rgba(60,70,84,.75)}
+  .gv-chip{position:absolute;background:var(--panel);border:1px solid var(--line-strong);border-radius:11px;box-shadow:0 12px 26px -10px rgba(0,0,0,.6);display:flex;align-items:center;gap:6px;padding:.42rem .6rem;font-size:.73rem;font-weight:600;color:var(--ink-soft)}
+  .gv-chip svg{width:14px;height:14px;color:var(--gold);flex:none}
+  .gv-chip.c1{top:-13px;right:-6px}
+  .gv-chip.c2{bottom:-15px;left:-4px}
+  .gv-badge{position:absolute;top:-16px;left:50%;transform:translateX(-50%);width:38px;height:38px;border-radius:11px;background:linear-gradient(135deg,#1a1c1f,#0b0c0e);border:1px solid rgba(226,196,102,.5);display:grid;place-items:center;box-shadow:0 10px 24px -8px rgba(0,0,0,.7),0 0 0 4px rgba(35,40,45,.9);z-index:2}
+  .gv-badge svg{width:18px;height:18px;color:var(--gold)}
+  .gift-offer{display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.05);border:1px solid var(--line);border-radius:14px;padding:11px 13px;margin-bottom:20px}
+  .go-gift{width:40px;height:40px;border-radius:11px;background:rgba(226,196,102,.15);color:var(--gold);display:grid;place-items:center;flex:none}
+  .go-gift svg{width:21px;height:21px}
+  .go-name{font-family:var(--sans);font-weight:600;color:var(--ink);font-size:.9rem;flex:1;line-height:1.25}
+  .go-old{color:var(--muted);text-decoration:line-through;font-size:.86rem;white-space:nowrap}
+  .go-free{background:#1fa85a;color:#fff;font-weight:700;font-size:.8rem;padding:.34rem .66rem;border-radius:8px;letter-spacing:.05em}
+  .gift-h{font-family:var(--display);font-size:1.62rem;line-height:1.16;color:var(--ink);text-align:center;margin-bottom:11px;font-weight:600}
+  .gift-h span{color:var(--gold)}
+  .gift-p{color:var(--muted);font-size:.96rem;line-height:1.6;text-align:center;margin-bottom:16px}
+  .gift-p b{color:var(--ink-soft);font-weight:600}
+  .gift-timer{text-align:center;color:var(--muted-2);font-size:.82rem;margin-bottom:16px}
+  .gift-timer b{font-family:var(--sans);font-variant-numeric:tabular-nums;color:var(--gold);font-weight:700;font-size:.98rem;letter-spacing:.03em}
+  .gift-cta{display:block;width:100%;text-align:center;background:linear-gradient(135deg,var(--bronze),var(--bronze-2));color:#fff;font-family:var(--sans);font-weight:700;font-size:1.06rem;padding:1rem;border:none;border-radius:14px;cursor:pointer;box-shadow:0 16px 32px -10px rgba(192,140,79,.6);transition:.2s}
+  .gift-cta:hover{filter:brightness(1.07);transform:translateY(-1px)}
+  .gift-skip{display:block;width:100%;text-align:center;background:none;border:none;color:var(--muted-2);font-size:.84rem;margin-top:13px;cursor:pointer}
+  .gift-skip:hover{color:var(--ink-soft);text-decoration:underline}
+  @media(max-width:520px){.gift-card{padding:20px 18px 22px}.gift-h{font-size:1.36rem}.gift-p{font-size:.92rem}}
+
+  /* ===== GIFT POPUP — capa de e-book ===== */
+  .gv-ebook{margin:6px 6px 32px;display:flex;justify-content:center}
+  .gv-book{position:relative;width:160px;border-radius:3px 11px 11px 3px;overflow:hidden;box-shadow:0 30px 56px -20px rgba(0,0,0,.78),0 6px 16px -6px rgba(0,0,0,.5);border:1px solid rgba(226,196,102,.32)}
+  .gv-book::before{content:"";position:absolute;top:0;bottom:0;left:0;width:9px;z-index:2;background:linear-gradient(90deg,rgba(0,0,0,.6),rgba(255,255,255,.07) 55%,rgba(0,0,0,.28))}
+  .gv-cover{background:linear-gradient(160deg,#343c45,#1b2026 72%);padding:18px 16px 16px 22px;min-height:224px;display:flex;flex-direction:column;position:relative}
+  .gv-cover::after{content:"";position:absolute;inset:0;background:radial-gradient(120% 80% at 85% 0,rgba(226,196,102,.18),transparent 55%);pointer-events:none}
+  .gv-cover .eb{font-size:.56rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:700;margin-bottom:auto;position:relative;z-index:2}
+  .gv-cover h4{font-family:var(--display);font-size:1.32rem;line-height:1;color:var(--ink);font-weight:600;margin-bottom:9px;position:relative;z-index:2}
+  .gv-cover .rule{width:32px;height:2px;background:var(--gold);border-radius:2px;margin-bottom:9px;position:relative;z-index:2}
+  .gv-cover p{font-size:.62rem;line-height:1.42;color:var(--muted-2);margin:0;position:relative;z-index:2}
+  .gv-cover .bk-foot{margin-top:13px;font-size:.55rem;letter-spacing:.15em;text-transform:uppercase;color:var(--ink-soft);font-weight:600;display:flex;align-items:center;gap:5px;position:relative;z-index:2}
+  .gv-cover .bk-foot .dot{width:5px;height:5px;border-radius:50%;background:var(--gold)}
+
+  .gv-cover .gv-logo{width:30px;height:auto;display:block;margin-bottom:11px;position:relative;z-index:2;filter:drop-shadow(0 2px 5px rgba(0,0,0,.4))}
+  .gv-cover .bk-foot{margin-top:13px;font-size:.52rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted-2);font-weight:600;position:relative;z-index:2}
+</style>
+</head>
+<body>
+<div class="grain"></div>
+
+<!-- ANNOUNCE -->
+<div class="announce"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg> <b>Lançamento:</b> 14 dias grátis para testar tudo — sem cartão de crédito</div>
+
+<!-- NAV -->
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a href="#" class="logo">
+      <div class="mark">H</div>
+      <div class="txt"><strong>HOTELERA</strong><span>Hotel App</span></div>
+    </a>
+    <nav class="nav-links">
+      <a class="l" href="#problema">O problema</a>
+      <a class="l" href="#solucao">Solução</a>
+      <a class="l" href="#recursos">Recursos</a>
+      <a class="l" href="#contratos">Contratos</a>
+      <a class="l" href="#comparativo">Comparativo</a>
+      <a class="l" href="#planos">Planos</a>
+      <a class="l" href="#duvidas">Dúvidas</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="#comecar" class="btn btn-primary">Acessar Sistema</a>
+      <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu">
+  <div class="mm-head"><span class="t">Navegar</span><button class="close" id="closeMenu" aria-label="Fechar">&times;</button></div>
+  <nav class="mm-list">
+    <a href="#problema"><span class="mi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg></span> O problema</a>
+    <a href="#solucao"><span class="mi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span> A solução</a>
+    <a href="#recursos"><span class="mi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 9 4.9V17L12 22 3 17V6.9L12 2Z"/><path d="m3 7 9 5 9-5"/></svg></span> Recursos</a>
+    <a href="#contratos"><span class="mi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z"/><path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2"/><path d="M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2"/><path d="M10 6h4M10 10h4M10 14h4"/></svg></span> Contratos corporativos</a>
+    <a href="#migracao"><span class="mi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg></span> Migração &amp; segurança</a>
+    <a href="#comparativo"><span class="mi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M12 3v18"/></svg></span> Comparativo</a>
+    <a href="#planos"><span class="mi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12.6 2.6A2 2 0 0 0 11.2 2H4a2 2 0 0 0-2 2v7.2a2 2 0 0 0 .6 1.4l8.8 8.8a2 2 0 0 0 2.8 0l6.4-6.4a2 2 0 0 0 0-2.8Z"/><circle cx="7.5" cy="7.5" r="1"/></svg></span> Planos</a>
+    <a href="#duvidas"><span class="mi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg></span> Dúvidas</a>
+    <a href="#comecar" class="go"><span class="mi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg></span> Começar grátis</a>
+  </nav>
+  <a class="mm-foot js-wa"><svg viewBox="0 0 24 24"><path d="M17.6 6.32A7.85 7.85 0 0 0 12 4a7.94 7.94 0 0 0-6.9 11.9L4 20l4.2-1.1A7.9 7.9 0 0 0 12 19.9a7.94 7.94 0 0 0 5.6-13.58ZM12 18.5a6.6 6.6 0 0 1-3.36-.92l-.24-.14-2.5.65.67-2.43-.16-.25A6.59 6.59 0 1 1 12 18.5Zm3.62-4.94c-.2-.1-1.17-.58-1.35-.64s-.31-.1-.44.1-.5.64-.62.77-.23.15-.43.05a5.41 5.41 0 0 1-1.6-.99 6 6 0 0 1-1.1-1.37c-.12-.2 0-.31.09-.41s.2-.23.3-.35a1.34 1.34 0 0 0 .2-.33.37.37 0 0 0 0-.35c0-.1-.44-1.06-.6-1.45s-.32-.33-.44-.34h-.38a.72.72 0 0 0-.52.24 2.18 2.18 0 0 0-.68 1.62 3.78 3.78 0 0 0 .8 2 8.7 8.7 0 0 0 3.33 2.94c.46.2.83.32 1.11.41a2.69 2.69 0 0 0 1.23.08 2 2 0 0 0 1.31-.93 1.62 1.62 0 0 0 .11-.92c-.04-.09-.17-.14-.37-.24Z"/></svg> Falar no WhatsApp — atendimento humano</a>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="ft-text">
+      <span class="badge reveal"><span class="dot"></span> Beta aberto · 14 dias grátis · Sem cartão</span>
+      <h1 class="reveal" data-d="1">Gerencie seu hotel <span class="soft">sem planilha e sem dor de cabeça.</span></h1>
+      <p class="lede reveal" data-d="2">Reservas, faturas, despesas e fluxo de caixa em um só sistema. Disponibilidade em tempo real, DRE automático e backup na nuvem — para pousadas, hotéis e hostels.</p>
+      <div class="cta-row reveal" data-d="3">
+        <a href="#comecar" class="btn btn-primary btn-lg">Comece grátis agora <span class="arrow">→</span></a>
+      </div>
+      <div class="trust reveal" data-d="4">
+        <span class="t"><span class="check">✓</span> Setup em 5 min</span>
+        <span class="t"><span class="check">✓</span> 14 dias grátis</span>
+        <span class="t"><span class="check">✓</span> Sem fidelidade</span>
+      </div>
+    </div>
+
+    <div class="hero-visual reveal" data-d="2">
+      <div class="float-chip chip-a">
+        <div class="ic" style="background:rgba(31,168,90,.18);color:var(--st-green)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
+        <div><small>Check-in concluído</small><b>Quarto 204 · 2 cliques</b></div>
+      </div>
+      <div class="float-chip chip-b">
+        <div class="ic" style="background:rgba(230,189,114,.18);color:var(--gold)">R$</div>
+        <div><small>Lucro operacional</small><b>R$ 42.360 hoje</b></div>
+      </div>
+      <div class="hero-card">
+        <div class="frame-bar"><i></i><i></i><i></i><span class="frame-url">app.hotelera.com.br/disponibilidade</span></div>
+        <div class="frame-body">
+        <div class="avail">
+          <div class="avail-top">
+            <div><b>Disponibilidade</b><small>Calendário de ocupação dos quartos</small></div>
+            <span class="range">22/05 – 24/06</span>
+          </div>
+          <div class="avail-legend">
+            <span class="lg"><i class="i-g"></i>Disponível <b>11</b></span>
+            <span class="lg"><i class="i-r"></i>Confirmada <b>0</b></span>
+            <span class="lg"><i class="i-y"></i>Overbook <b>0</b></span>
+            <span class="lg"><i class="i-n"></i>Manutenção <b>1</b></span>
+          </div>
+          <div class="avail-grid">
+            <div class="ag-row">
+              <div class="ag-label"></div>
+              <div class="ag-track">
+                <div class="ag-day"><span class="wd">S</span><span class="dn">22</span></div><div class="ag-day"><span class="wd">S</span><span class="dn">23</span></div><div class="ag-day"><span class="wd">D</span><span class="dn">24</span></div><div class="ag-day today"><span class="wd">S</span><span class="dn">25</span></div><div class="ag-day"><span class="wd">T</span><span class="dn">26</span></div><div class="ag-day"><span class="wd">Q</span><span class="dn">27</span></div><div class="ag-day"><span class="wd">Q</span><span class="dn">28</span></div><div class="ag-day"><span class="wd">S</span><span class="dn">29</span></div><div class="ag-day"><span class="wd">S</span><span class="dn">30</span></div><div class="ag-day"><span class="wd">D</span><span class="dn">31</span></div><div class="ag-day"><span class="wd">S</span><span class="dn">1</span></div><div class="ag-day"><span class="wd">T</span><span class="dn">2</span></div><div class="ag-day"><span class="wd">Q</span><span class="dn">3</span></div><div class="ag-day"><span class="wd">Q</span><span class="dn">4</span></div><div class="ag-day"><span class="wd">S</span><span class="dn">5</span></div><div class="ag-day"><span class="wd">S</span><span class="dn">6</span></div>
+              </div>
+            </div>
+            <div class="ag-row"><div class="ag-label"><b>101</b><small>standard</small></div><div class="ag-track"><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span></div></div>
+            <div class="ag-row"><div class="ag-label"><b>103</b><small>standard</small></div><div class="ag-track"><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c r"></span><span class="c r"></span><span class="c r"></span><span class="c g"></span><span class="c g"></span><span class="c r"></span><span class="c r"></span><span class="c g"></span><span class="c g"></span></div></div>
+            <div class="ag-row"><div class="ag-label"><b>104</b><small>standard</small></div><div class="ag-track"><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c y"></span><span class="c y"></span><span class="c y"></span><span class="c y"></span><span class="c y"></span><span class="c r"></span><span class="c r"></span></div></div>
+            <div class="ag-row"><div class="ag-label"><b>202</b><small>deluxe</small></div><div class="ag-track"><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c r"></span><span class="c r"></span><span class="c r"></span><span class="c r"></span><span class="c r"></span><span class="c r"></span><span class="c g"></span><span class="c g"></span></div></div>
+            <div class="ag-row"><div class="ag-label"><b>204</b><small>deluxe</small></div><div class="ag-track"><span class="c r"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span></div></div>
+            <div class="ag-row"><div class="ag-label"><b>302</b><small>suite</small></div><div class="ag-track"><span class="c n"></span><span class="c n"></span><span class="c n"></span><span class="c n"></span><span class="c n"></span><span class="c n"></span><span class="c n"></span><span class="c n"></span><span class="c n"></span><span class="c r"></span><span class="c r"></span><span class="c r"></span><span class="c r"></span><span class="c r"></span><span class="c n"></span><span class="c n"></span></div></div>
+            <div class="ag-row"><div class="ag-label"><b>303</b><small>suite</small></div><div class="ag-track"><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c r"></span><span class="c r"></span><span class="c r"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span></div></div>
+          </div>
+        </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SOCIAL STRIP -->
+<div class="strip">
+  <div class="wrap">
+    <p class="reveal">Feito para a realidade de quem opera hospedagem no Brasil</p>
+    <div class="strip-items reveal" data-d="1">
+      <span class="si"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 22v-6.5M14 22v-6.5M15 16a5 5 0 0 0-6 0M12 7h.01M16 7h.01M8 7h.01M12 11h.01M16 11h.01M8 11h.01M3 22h18M4 22V4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v18"/></svg></span> Pousadas</span>
+      <span class="si"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20a1 1 0 0 1-1-1v-1a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v1a1 1 0 0 1-1 1Z"/><path d="M20 16a8 8 0 1 0-16 0"/><path d="M12 4v4M10 4h4"/></svg></span> Hotéis boutique</span>
+      <span class="si"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 4v16M2 8h18a2 2 0 0 1 2 2v10M2 17h20M6 8V6a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"/></svg></span> Hostels</span>
+      <span class="si"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="16" y="16" width="6" height="6" rx="1"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="9" y="2" width="6" height="6" rx="1"/><path d="M5 16v-2a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v2M12 12V8"/></svg></span> Redes pequenas</span>
+      <span class="si"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="20" x2="12" y2="10"/><line x1="18" y1="20" x2="18" y2="4"/><line x1="6" y1="20" x2="6" y2="16"/></svg></span> Gestão profissional</span>
+    </div>
+  </div>
+</div>
+
+<!-- PROBLEM -->
+<section id="problema" class="prob-bg">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">O Problema</span>
+      <h2>Você reconhece isso?</h2>
+      <p>Planilha que ninguém entende, reserva esquecida, hóspede sem quarto e o financeiro virou um quebra-cabeça.</p>
+    </div>
+    <div class="cards-4">
+      <div class="pcard reveal" data-d="1"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M9 12h6M9 16h6"/></svg></div><h3>Reservas na planilha</h3><p>Duas pessoas mexem ao mesmo tempo, alguém sobrescreve o que o outro fez e ninguém sabe quem fechou aquela reserva.</p></div>
+      <div class="pcard reveal" data-d="2"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg></div><h3>Overbooking constante</h3><p>Sem visão real da ocupação, dois hóspedes aparecem pedindo o mesmo quarto na mesma data. Constrangimento garantido.</p></div>
+      <div class="pcard reveal" data-d="3"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12V7H5a2 2 0 0 1 0-4h14v4"/><path d="M3 5v14a2 2 0 0 0 2 2h16v-5"/><path d="M18 12a2 2 0 0 0 0 4h4v-4Z"/></svg></div><h3>Financeiro descontrolado</h3><p>Não sabe quanto entrou, quanto saiu, quem deve, quanto sobrou. No fim do mês a conta nunca fecha e o lucro é um mistério.</p></div>
+      <div class="pcard reveal" data-d="4"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="7.5" cy="15.5" r="5.5"/><path d="m21 2-9.6 9.6"/><path d="m15.5 7.5 3 3L22 7l-3-3"/></svg></div><h3>Equipe sem controle</h3><p>Todo mundo vê tudo: recepcionista mexendo no caixa, camareira vendo contrato corporativo. Risco e bagunça.</p></div>
+    </div>
+    <div class="insight reveal">Hotéis e pousadas que migram da planilha para um sistema profissional <b>acabam com o overbooking, param de perder receita</b> com cobrança esquecida e ganham horas de gestão toda semana.</div>
+  </div>
+</section>
+
+<!-- SOLUTION -->
+<section id="solucao">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">A Solução</span>
+      <h2>Tudo o que o seu hotel precisa em um <span class="accent">único sistema</span></h2>
+      <p>Hotelera junta reservas, financeiro e equipe em uma plataforma feita para a realidade de quem trabalha com hospedagem no Brasil.</p>
+    </div>
+    <div class="pillars">
+      <div class="pillar reveal" data-d="1"><div class="num">1</div><h3>Reservas centralizadas</h3><p>Calendário visual com disponibilidade em tempo real, check-in e check-out em dois cliques. Acabou o overbooking.</p></div>
+      <div class="pillar reveal" data-d="2"><div class="num">2</div><h3>Financeiro completo</h3><p>Faturas, despesas, fluxo de caixa e DRE automáticos. Veja se o hotel está dando lucro de verdade — todo dia.</p></div>
+      <div class="pillar reveal" data-d="3"><div class="num">3</div><h3>Equipe com permissões</h3><p>Cada função vê só o que precisa. Recepcionista, gerente, financeiro — controle de acesso por papel.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section id="recursos">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">O que faz a diferença</span>
+      <h2>Por que a Hotelera é <span class="accent">diferente</span></h2>
+      <p>Não é um PMS engessado de hotel grande nem uma planilha colorida. É a ferramenta certa para pousadas e hotéis pequenos e médios.</p>
+    </div>
+
+    <!-- Feature 1: Availability calendar -->
+    <div class="featrow">
+      <div class="ft-text reveal">
+        <span class="eyebrow">Disponibilidade em tempo real</span>
+        <h3>Calendário visual que toda a equipe enxerga ao mesmo tempo.</h3>
+        <p>Cada reserva atualiza a disponibilidade na hora. Recepcionista, gerente e dono veem o mesmo painel — sem conflitos, sem overbooking, sem confusão com planilha compartilhada.</p>
+        <ul class="ft-list">
+          <li><span class="ck">✓</span> Calendário visual por quarto e por data</li>
+          <li><span class="ck">✓</span> Bloqueio automático de datas ocupadas</li>
+          <li><span class="ck">✓</span> Check-in e check-out em dois cliques</li>
+          <li><span class="ck">✓</span> Histórico completo de cada hóspede</li>
+        </ul>
+      </div>
+      <div class="mock reveal" data-d="1">
+        <div class="avail">
+          <div class="avail-top">
+            <div><b>Disponibilidade</b><small>Calendário de ocupação dos quartos</small></div>
+            <span class="range">tempo real</span>
+          </div>
+          <div class="avail-legend">
+            <span class="lg"><i class="i-g"></i>Disponível <b>11</b></span>
+            <span class="lg"><i class="i-r"></i>Confirmada <b>5</b></span>
+            <span class="lg"><i class="i-y"></i>Overbook <b>1</b></span>
+            <span class="lg"><i class="i-n"></i>Manutenção <b>1</b></span>
+          </div>
+          <div class="avail-grid">
+            <div class="ag-row">
+              <div class="ag-label"></div>
+              <div class="ag-track">
+                <div class="ag-day"><span class="wd">S</span><span class="dn">22</span></div><div class="ag-day"><span class="wd">S</span><span class="dn">23</span></div><div class="ag-day"><span class="wd">D</span><span class="dn">24</span></div><div class="ag-day today"><span class="wd">S</span><span class="dn">25</span></div><div class="ag-day"><span class="wd">T</span><span class="dn">26</span></div><div class="ag-day"><span class="wd">Q</span><span class="dn">27</span></div><div class="ag-day"><span class="wd">Q</span><span class="dn">28</span></div><div class="ag-day"><span class="wd">S</span><span class="dn">29</span></div><div class="ag-day"><span class="wd">S</span><span class="dn">30</span></div><div class="ag-day"><span class="wd">D</span><span class="dn">31</span></div><div class="ag-day"><span class="wd">S</span><span class="dn">1</span></div><div class="ag-day"><span class="wd">T</span><span class="dn">2</span></div><div class="ag-day"><span class="wd">Q</span><span class="dn">3</span></div><div class="ag-day"><span class="wd">Q</span><span class="dn">4</span></div><div class="ag-day"><span class="wd">S</span><span class="dn">5</span></div><div class="ag-day"><span class="wd">S</span><span class="dn">6</span></div>
+              </div>
+            </div>
+            <div class="ag-row"><div class="ag-label"><b>101</b><small>standard</small></div><div class="ag-track"><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span></div></div>
+            <div class="ag-row"><div class="ag-label"><b>102</b><small>standard</small></div><div class="ag-track"><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c r"></span><span class="c r"></span></div></div>
+            <div class="ag-row"><div class="ag-label"><b>103</b><small>standard</small></div><div class="ag-track"><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c r"></span><span class="c r"></span><span class="c r"></span><span class="c g"></span><span class="c g"></span><span class="c r"></span><span class="c r"></span><span class="c g"></span><span class="c g"></span></div></div>
+            <div class="ag-row"><div class="ag-label"><b>104</b><small>standard</small></div><div class="ag-track"><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c y"></span><span class="c y"></span><span class="c y"></span><span class="c y"></span><span class="c y"></span><span class="c r"></span><span class="c r"></span></div></div>
+            <div class="ag-row"><div class="ag-label"><b>105</b><small>triplo</small></div><div class="ag-track"><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span></div></div>
+            <div class="ag-row"><div class="ag-label"><b>201</b><small>deluxe</small></div><div class="ag-track"><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span></div></div>
+            <div class="ag-row"><div class="ag-label"><b>202</b><small>deluxe</small></div><div class="ag-track"><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c r"></span><span class="c r"></span><span class="c r"></span><span class="c r"></span><span class="c r"></span><span class="c r"></span><span class="c g"></span><span class="c g"></span></div></div>
+            <div class="ag-row"><div class="ag-label"><b>203</b><small>deluxe</small></div><div class="ag-track"><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c r"></span><span class="c r"></span><span class="c r"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span></div></div>
+            <div class="ag-row"><div class="ag-label"><b>204</b><small>deluxe</small></div><div class="ag-track"><span class="c r"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span></div></div>
+            <div class="ag-row"><div class="ag-label"><b>301</b><small>suite</small></div><div class="ag-track"><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span></div></div>
+            <div class="ag-row"><div class="ag-label"><b>302</b><small>suite</small></div><div class="ag-track"><span class="c n"></span><span class="c n"></span><span class="c n"></span><span class="c n"></span><span class="c n"></span><span class="c n"></span><span class="c n"></span><span class="c n"></span><span class="c n"></span><span class="c r"></span><span class="c r"></span><span class="c r"></span><span class="c r"></span><span class="c r"></span><span class="c n"></span><span class="c n"></span></div></div>
+            <div class="ag-row"><div class="ag-label"><b>303</b><small>suite</small></div><div class="ag-track"><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span><span class="c r"></span><span class="c r"></span><span class="c r"></span><span class="c g"></span><span class="c g"></span><span class="c g"></span></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Feature 2: DRE (flipped) -->
+    <div class="featrow flip">
+      <div class="ft-text reveal">
+        <span class="eyebrow">Financeiro e DRE automáticos</span>
+        <h3>Saiba todo dia se o hotel está dando lucro.</h3>
+        <p>Cada reserva, fatura e despesa entra automaticamente no fluxo de caixa e no DRE. Receita, custo variável, custo fixo, lucro operacional — calculados sozinhos, atualizados em tempo real.</p>
+        <ul class="ft-list">
+          <li><span class="ck">✓</span> Fluxo de caixa automático (entradas e saídas)</li>
+          <li><span class="ck">✓</span> DRE mensal com margem de lucro real</li>
+          <li><span class="ck">✓</span> 12 categorias de despesa pré-configuradas</li>
+          <li><span class="ck">✓</span> Relatórios para o contador em um clique</li>
+        </ul>
+      </div>
+      <div class="mock reveal" data-d="1">
+        <div class="mock-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="20" x2="12" y2="10"/><line x1="18" y1="20" x2="18" y2="4"/><line x1="6" y1="20" x2="6" y2="16"/></svg> DRE <span class="pill">Março / 2026</span></div>
+        <div class="dre-row pos"><span class="lbl">Receita de diárias</span><span class="val">R$ 84.320</span></div>
+        <div class="dre-row pos"><span class="lbl">Receita de extras</span><span class="val">R$ 6.180</span></div>
+        <div class="dre-row neg"><span class="lbl">Despesas operacionais</span><span class="val">−R$ 28.940</span></div>
+        <div class="dre-row neg"><span class="lbl">Folha + encargos</span><span class="val">−R$ 19.200</span></div>
+        <div class="dre-row total"><span class="lbl">Lucro operacional</span><span class="val">R$ 42.360</span></div>
+        <div class="dre-foot">✓ Margem operacional de 46,8% — atualizada em tempo real</div>
+      </div>
+    </div>
+
+    <!-- Feature 3: Faturas -->
+    <div class="featrow">
+      <div class="ft-text reveal">
+        <span class="eyebrow">Faturas e cobrança</span>
+        <h3>Faturas e cobrança sem planilha paralela.</h3>
+        <p>Gere faturas a partir de reservas ou de contratos corporativos, acompanhe o status de cada cobrança e receba lembretes automáticos antes do vencimento. Pago, em aberto e vencido — tudo separado e na sua frente.</p>
+        <ul class="ft-list">
+          <li><span class="ck">✓</span> Faturas vinculadas a reservas e hóspedes</li>
+          <li><span class="ck">✓</span> Status visual: paga, em aberto, vencida</li>
+          <li><span class="ck">✓</span> Contratos corporativos para empresas parceiras</li>
+          <li><span class="ck">✓</span> Exportação para o financeiro / contador</li>
+        </ul>
+      </div>
+      <div class="mock reveal" data-d="1">
+        <div class="mock-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z"/><path d="M8 7h8M8 11h8M8 15h5"/></svg> Faturas <span class="pill">últimos 30 dias</span></div>
+        <div class="inv"><div class="info"><b>João Pereira</b><small>Reserva #2087 · 4 diárias</small></div><span class="amt">R$ 1.420</span><span class="tag pago">Pago</span></div>
+        <div class="inv"><div class="info"><b>Empresa Logística Sul</b><small>Contrato corporativo</small></div><span class="amt">R$ 8.900</span><span class="tag pago">Pago</span></div>
+        <div class="inv"><div class="info"><b>Mariana Costa</b><small>Reserva #2104 · 7 diárias</small></div><span class="amt">R$ 2.450</span><span class="tag aberto">Em aberto</span></div>
+        <div class="inv"><div class="info"><b>Eduardo Lima</b><small>Reserva #2091 · 3 diárias</small></div><span class="amt">R$ 980</span><span class="tag venc">Vencida</span></div>
+        <div class="inv-foot">✓ Total em aberto: R$ 3.430 — sistema avisa antes do vencimento</div>
+      </div>
+    </div>
+
+    <!-- Feature 4: Permissions (flipped) -->
+    <div class="featrow flip">
+      <div class="ft-text reveal">
+        <span class="eyebrow">Equipe com controle de acesso</span>
+        <h3>Cada pessoa vê só o que precisa fazer o trabalho.</h3>
+        <p>Defina papéis claros: Admin, Gerente, Financeiro, Recepção. Recepcionista não acessa o caixa, camareira não vê o contrato corporativo, gerente vê tudo. Bagunça, fim.</p>
+        <ul class="ft-list">
+          <li><span class="ck">✓</span> Papéis pré-configurados (e customizáveis)</li>
+          <li><span class="ck">✓</span> Acesso por módulo (reservas, financeiro, configuração)</li>
+          <li><span class="ck">✓</span> Histórico de quem fez o quê no sistema</li>
+          <li><span class="ck">✓</span> Adicione e remova usuários a qualquer hora</li>
+        </ul>
+      </div>
+      <div class="mock reveal" data-d="1">
+        <div class="mock-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg> Papéis e permissões</div>
+        <table class="perm">
+          <thead><tr><th>Módulo</th><th class="c">Admin</th><th class="c">Gerente</th><th class="c">Recepção</th></tr></thead>
+          <tbody>
+            <tr><td>Reservas</td><td class="c yes">✓</td><td class="c yes">✓</td><td class="c yes">✓</td></tr>
+            <tr><td>Quartos</td><td class="c yes">✓</td><td class="c yes">✓</td><td class="c no">—</td></tr>
+            <tr><td>Faturas</td><td class="c yes">✓</td><td class="c yes">✓</td><td class="c no">—</td></tr>
+            <tr><td>DRE / Fluxo</td><td class="c yes">✓</td><td class="c yes">✓</td><td class="c no">—</td></tr>
+            <tr><td>Configurações</td><td class="c yes">✓</td><td class="c no">—</td><td class="c no">—</td></tr>
+            <tr><td>Usuários</td><td class="c yes">✓</td><td class="c no">—</td><td class="c no">—</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CORPORATE CONTRACTS (faturamento recorrente) -->
+<section id="contratos">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="excl-badge"><span class="dot"></span> Exclusivo Hotelera</span>
+      <h2>Fature empresas como <span class="accent">locação recorrente.</span></h2>
+      <p>Isso nenhum outro sistema de hotel faz: alugue suítes e quartos para empresas em contratos mensais, bimestrais, semestrais ou anuais — com faturas automáticas a cada 15 ou 30 dias. Receita previsível, no piloto automático.</p>
+    </div>
+
+    <div class="inv-dash reveal">
+      <div class="idh">
+        <div><b>Vendas por Faturas</b><small>Gerencie contratos corporativos e faturamento</small></div>
+        <span class="newbtn">+ Novo Contrato</span>
+      </div>
+      <div class="kpis">
+        <div class="kpi"><div><span class="lbl">Total de Contratos</span><span class="val">40</span></div><div class="ic ic-brown"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6"/><path d="M16 13H8M16 17H8"/></svg></div></div>
+        <div class="kpi"><div><span class="lbl">Contratos Ativos</span><span class="val">29</span></div><div class="ic ic-green"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div></div>
+        <div class="kpi"><div><span class="lbl">Receita Mensal</span><span class="val">R$ 203.320,00</span></div><div class="ic ic-brown"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="2" x2="12" y2="22"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div></div>
+        <div class="kpi"><div><span class="lbl">Faturas Pendentes</span><span class="val">6</span></div><div class="ic ic-amber"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div></div>
+      </div>
+      <div class="inv-search">
+        <div class="sb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg> Buscar por empresa ou CNPJ…</div>
+        <div class="ft">Todos os Tipos ▾</div>
+        <div class="ft">Todos os Status ▾</div>
+      </div>
+      <div class="ct-grid">
+        <div class="ct-card">
+          <div class="ct-head brown">
+            <div><div class="co">Logística Sul Express LTDA</div><div class="meta">CNPJ: 12.XXX.345/0001-XX<br>Contato: Contato Logística</div></div>
+            <div class="rec">Mensal<b>R$ 5.824,00/mês</b></div>
+          </div>
+          <div class="ct-body">
+            <div class="ct-top"><span class="pill-on">Ativo</span><div class="ct-total"><small>Valor Total</small><b>R$ 5.824,00</b></div></div>
+            <div class="ct-rows">
+              <div class="r"><span class="i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></span> Período: 07/02/2026 – 07/03/2026</div>
+              <div class="r"><span class="i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z"/><path d="M8 7h8M8 11h8M8 15h5"/></svg></span> Faturamento: Bimestral</div>
+              <div class="r"><span class="i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/><path d="m9 16 2 2 4-4"/></svg></span> Próxima fatura: 28/05/2026</div>
+              <div class="r"><span class="i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></span> Quartos: 3 incluídos</div>
+            </div>
+            <div class="ct-acts"><span class="a a-edit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/><path d="m15 5 4 4"/></svg> Editar</span><span class="a a-fat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2 11 13"/><path d="M22 2 15 22l-4-9-9-4Z"/></svg> Faturar</span><span class="a a-del"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg></span></div>
+          </div>
+        </div>
+        <div class="ct-card">
+          <div class="ct-head purple">
+            <div><div class="co">TechBR Consultoria SA</div><div class="meta">CNPJ: 58.XXX.219/0001-XX<br>Contato: Contato TechBR</div></div>
+            <div class="rec">Semestral<b>R$ 4.111,00/mês</b></div>
+          </div>
+          <div class="ct-body">
+            <div class="ct-top"><span class="pill-on">Ativo</span><div class="ct-total"><small>Valor Total</small><b>R$ 24.666,00</b></div></div>
+            <div class="ct-rows">
+              <div class="r"><span class="i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></span> Período: 13/11/2025 – 13/05/2026</div>
+              <div class="r"><span class="i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z"/><path d="M8 7h8M8 11h8M8 15h5"/></svg></span> Faturamento: Mensal</div>
+              <div class="r"><span class="i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/><path d="m9 16 2 2 4-4"/></svg></span> Próxima fatura: 23/05/2026</div>
+              <div class="r"><span class="i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></span> Quartos: 2 incluídos</div>
+            </div>
+            <div class="ct-acts"><span class="a a-edit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/><path d="m15 5 4 4"/></svg> Editar</span><span class="a a-fat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2 11 13"/><path d="M22 2 15 22l-4-9-9-4Z"/></svg> Faturar</span><span class="a a-del"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg></span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="contratos-benefits">
+      <div class="cb reveal" data-d="1"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m17 2 4 4-4 4"/><path d="M3 11v-1a4 4 0 0 1 4-4h14"/><path d="m7 22-4-4 4-4"/><path d="M21 13v1a4 4 0 0 1-4 4H3"/></svg></span><h4>Receita recorrente</h4><p>Contratos que faturam sozinhos, mês após mês. A previsibilidade de caixa que planilha nenhuma te dá.</p></div>
+      <div class="cb reveal" data-d="2"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M17 14h-6M13 18H7"/></svg></span><h4>Ciclos flexíveis</h4><p>Mensal, bimestral, semestral ou anual — e faturas a cada 15 ou 30 dias. Você define o ritmo de cada empresa.</p></div>
+      <div class="cb reveal" data-d="3"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z"/><path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2"/><path d="M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2"/><path d="M10 6h4M10 10h4M10 14h4"/></svg></span><h4>Feito para B2B</h4><p>Suítes alugadas para empresas parceiras, com CNPJ, contato e os quartos já vinculados ao contrato.</p></div>
+      <div class="cb reveal" data-d="4"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg></span><h4>Cobrança no automático</h4><p>O sistema emite a fatura e avisa antes do vencimento. Você nunca mais esquece de cobrar um contrato.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- MIGRATION & SECURITY -->
+<section id="migracao">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Migração e segurança</span>
+      <h2>Migrar é simples. Seus dados, <span class="accent">sempre seguros.</span></h2>
+      <p>Sair da planilha não precisa ser um perrengue — e suas informações ficam protegidas desde o primeiro dia.</p>
+    </div>
+    <div class="mig-grid">
+      <div class="mig-card reveal" data-d="1"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg></div><h3>Importe sua planilha</h3><p>Traga quartos e reservas por arquivo CSV. Você não recomeça do zero — em minutos o sistema já está com seus dados.</p></div>
+      <div class="mig-card reveal" data-d="2"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg></div><h3>Backup automático</h3><p>Todo dia, na nuvem. Nunca mais perca dados por arquivo corrompido, computador formatado ou planilha sobrescrita.</p></div>
+      <div class="mig-card reveal" data-d="3"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div><h3>Dados criptografados</h3><p>Conexão segura e criptografia padrão de mercado protegendo todas as informações do seu hotel e dos hóspedes.</p></div>
+      <div class="mig-card reveal" data-d="4"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg></div><h3>Conformidade com a LGPD</h3><p>O tratamento dos dados segue a Lei Geral de Proteção de Dados. Transparência e controle sobre as informações.</p></div>
+    </div>
+    <div class="mig-foot reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 9.9-1"/></svg> <b>Sem aprisionamento:</b> seus dados são seus. Exporte tudo quando quiser, a qualquer momento.</div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="how-bg">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Como funciona</span>
+      <h2>5 minutos para começar. <span class="accent">O resto é trabalhar.</span></h2>
+      <p>Três passos simples e o sistema já está rodando no seu hotel. Sem instalação, sem TI, sem treinamento longo.</p>
+    </div>
+    <div class="steps">
+      <div class="step reveal" data-d="1"><span class="big">01</span><h3>Cadastre seu hotel <span class="est">~2 min</span></h3><p>Nome, CNPJ, endereço, dados de contato. <b>Acesso imediato</b> ao painel sem cartão de crédito.</p></div>
+      <div class="step reveal" data-d="2"><span class="big">02</span><h3>Cadastre quartos e tarifas <span class="est">~10 min</span></h3><p>Adicione seus quartos com categoria, capacidade e diária. <b>Migre da planilha</b> com importação CSV se preferir.</p></div>
+      <div class="step reveal" data-d="3"><span class="big">03</span><h3>Comece a registrar reservas <span class="est">imediato</span></h3><p>Convide sua equipe, defina permissões e opere o hotel inteiro pelo navegador — celular, tablet ou desktop.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="stats-band">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">O que você ganha</span>
+      <h2>Menos planilha. Mais controle. <span class="accent">Mais lucro.</span></h2>
+      <p>O que muda na prática quando a Hotelera assume a operação do seu hotel.</p>
+    </div>
+    <div class="stats">
+      <div class="stat reveal" data-d="1"><div class="n">5<span class="u">min</span></div><p>Para sair do zero pra registrar a primeira reserva</p></div>
+      <div class="stat reveal" data-d="2"><div class="n">0</div><p>Overbooking — disponibilidade em tempo real</p></div>
+      <div class="stat reveal" data-d="3"><div class="n">24<span class="u">/7</span></div><p>Acesso na nuvem — celular, tablet ou desktop</p></div>
+      <div class="stat reveal" data-d="4"><div class="n">∞</div><p>Reservas, hóspedes e faturas — sem limite</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CASES -->
+<section class="cases-bg">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Casos de uso</span>
+      <h2>Pra quem a Hotelera foi feita</h2>
+      <p>Pousadas, hotéis e hostels que querem operar como gente grande sem pagar o preço de um software corporativo.</p>
+    </div>
+    <div class="cases">
+      <div class="case reveal" data-d="1">
+        <p>Pousadas familiares que <mark>operam com 2–3 pessoas</mark> e precisam parar de brigar com planilha: tudo em um lugar, recepcionista e dono enxergando a mesma realidade.</p>
+        <div class="who"><div class="av">PF</div><div><b>Pousada familiar</b><small>5–15 quartos · equipe enxuta</small></div></div>
+      </div>
+      <div class="case reveal" data-d="2">
+        <p>Hotel boutique que cresceu e precisa de <mark>controle financeiro de verdade</mark>: DRE mensal, faturas vinculadas a reservas e contratos corporativos com empresas locais.</p>
+        <div class="who"><div class="av">HB</div><div><b>Hotel boutique</b><small>15–50 quartos · busca profissionalização</small></div></div>
+      </div>
+      <div class="case reveal" data-d="3">
+        <p>Rede pequena com <mark>2–4 unidades</mark> que precisa de uma única ferramenta padrão para todas as casas — mesmo fluxo, mesma forma de cobrar, mesmo relatório no fim do mês.</p>
+        <div class="who"><div class="av">RH</div><div><b>Rede de hotéis</b><small>2–4 unidades · gestão centralizada</small></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMPARE -->
+<section id="comparativo">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Comparativo</span>
+      <h2>Hotelera vs. as alternativas</h2>
+      <p>Antes de ver o preço, veja o que você ganha em troca.</p>
+    </div>
+    <div class="cmp-wrap reveal">
+      <table class="cmp">
+        <thead><tr><th></th><th>Planilha</th><th>PMS tradicional</th><th class="hot">Hotelera</th></tr></thead>
+        <tbody>
+          <tr><th>Custo mensal</th><td>R$ 0</td><td>R$ 500–2.000</td><td class="hot">A partir de R$ 49,90</td></tr>
+          <tr><th>Setup</th><td>Improvisado</td><td>1–3 meses + treinamento</td><td class="hot">5 minutos</td></tr>
+          <tr><th>Overbooking</th><td>Frequente</td><td>Raro</td><td class="hot">Bloqueado por padrão</td></tr>
+          <tr><th>DRE automático</th><td>Não</td><td>Sim (com fricção)</td><td class="hot">Sim — atualizado em tempo real</td></tr>
+          <tr><th>Acesso simultâneo</th><td>Caótico (conflitos)</td><td>Limitado por licença</td><td class="hot">Toda a equipe ao mesmo tempo</td></tr>
+          <tr><th>Permissões por papel</th><td>Inexistente</td><td>Sim</td><td class="hot">Sim — Admin, Gerente, Recepção</td></tr>
+          <tr><th>Faturamento recorrente B2B</th><td>Não</td><td>Raríssimo</td><td class="hot">Sim — mensal, bimestral, anual</td></tr>
+          <tr><th>Backup</th><td>Você lembra de fazer?</td><td>Manual ou caro</td><td class="hot">Automático, todo dia</td></tr>
+          <tr><th>Cancelamento</th><td>—</td><td>Multa contratual</td><td class="hot">1 clique, sem multa</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section id="planos" class="pricing-bg">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Planos</span>
+      <h2>Mais barato que uma planilha mal feita <span class="accent">custa em retrabalho.</span></h2>
+      <p>14 dias grátis em qualquer plano. Sem cartão de crédito no cadastro. Cancele quando quiser.</p>
+    </div>
+    <div class="billing-toggle reveal">
+      <button class="bt-opt active" data-bill="anual" type="button">Anual <span class="save">2 meses grátis</span></button>
+      <button class="bt-opt" data-bill="mensal" type="button">Mensal</button>
+    </div>
+    <div class="plans">
+      <div class="plan reveal" data-d="1" data-anual="49,90" data-mensal="59,90">
+        <span class="tier">Medium</span>
+        <div class="price"><span class="amt">R$ 49,90</span><span class="per">/mês</span></div>
+        <div class="bill">no plano anual · cobrado 1x/ano</div>
+        <div class="for">Para pousadas e hotéis com até 10 quartos</div>
+        <ul>
+          <li><span class="ck">✓</span> Até 10 quartos</li>
+          <li><span class="ck">✓</span> Reservas ilimitadas</li>
+          <li><span class="ck">✓</span> Disponibilidade em tempo real</li>
+          <li><span class="ck">✓</span> Faturas e cobrança</li>
+          <li><span class="ck">✓</span> Fluxo de caixa e DRE</li>
+          <li><span class="ck">✓</span> Até 3 usuários</li>
+          <li><span class="ck">✓</span> Suporte por email</li>
+          <li class="off"><span class="ck">—</span> Contratos corporativos</li>
+        </ul>
+        <a href="#comecar" class="btn btn-ghost">Comece grátis</a>
+      </div>
+
+      <div class="plan feat reveal" data-d="2" data-anual="99,90" data-mensal="119,90">
+        <span class="badge-top">Mais escolhido</span>
+        <span class="tier">Pro</span>
+        <div class="price"><span class="amt">R$ 99,90</span><span class="per">/mês</span></div>
+        <div class="bill">no plano anual · cobrado 1x/ano</div>
+        <div class="for">Para hotéis com até 20 quartos</div>
+        <ul>
+          <li><span class="ck">✓</span> Até 20 quartos</li>
+          <li><span class="ck">✓</span> Reservas ilimitadas</li>
+          <li><span class="ck">✓</span> Disponibilidade em tempo real</li>
+          <li><span class="ck">✓</span> Faturas e cobrança</li>
+          <li><span class="ck">✓</span> Fluxo de caixa e DRE</li>
+          <li><span class="ck">✓</span> Até 8 usuários</li>
+          <li><span class="ck">✓</span> Contratos corporativos</li>
+          <li><span class="ck">✓</span> Suporte prioritário</li>
+        </ul>
+        <a href="#comecar" class="btn btn-primary">Comece grátis →</a>
+      </div>
+
+      <div class="plan reveal" data-d="3" data-anual="149,90" data-mensal="179,90">
+        <span class="tier">Enterprise</span>
+        <div class="price"><span class="amt">R$ 149,90</span><span class="per">/mês</span></div>
+        <div class="bill">no plano anual · cobrado 1x/ano</div>
+        <div class="for">Para hotéis com até 30 quartos</div>
+        <ul>
+          <li><span class="ck">✓</span> Até 30 quartos</li>
+          <li><span class="ck">✓</span> Reservas ilimitadas</li>
+          <li><span class="ck">✓</span> Disponibilidade em tempo real</li>
+          <li><span class="ck">✓</span> Faturas e cobrança</li>
+          <li><span class="ck">✓</span> Fluxo de caixa e DRE</li>
+          <li><span class="ck">✓</span> Até 15 usuários</li>
+          <li><span class="ck">✓</span> Contratos corporativos</li>
+          <li><span class="ck">✓</span> Suporte prioritário</li>
+        </ul>
+        <a href="#comecar" class="btn btn-ghost">Comece grátis</a>
+      </div>
+
+      <div class="plan reveal" data-d="4" data-anual="199,90" data-mensal="239,90">
+        <span class="tier">Master</span>
+        <div class="price"><span class="amt">R$ 199,90</span><span class="per">/mês</span></div>
+        <div class="bill">no plano anual · cobrado 1x/ano</div>
+        <div class="for">Para hotéis e redes com até 50 quartos</div>
+        <ul>
+          <li><span class="ck">✓</span> Até 50 quartos</li>
+          <li><span class="ck">✓</span> Reservas ilimitadas</li>
+          <li><span class="ck">✓</span> Disponibilidade em tempo real</li>
+          <li><span class="ck">✓</span> Faturas e cobrança</li>
+          <li><span class="ck">✓</span> Fluxo de caixa e DRE</li>
+          <li><span class="ck">✓</span> Usuários ilimitados</li>
+          <li><span class="ck">✓</span> Contratos corporativos</li>
+          <li><span class="ck">✓</span> Suporte dedicado por WhatsApp</li>
+        </ul>
+        <a href="#comecar" class="btn btn-ghost">Comece grátis</a>
+      </div>
+    </div>
+    <p class="pricing-note reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.3 1 2.3h6c0-1 .4-1.8 1-2.3A7 7 0 0 0 12 2Z"/></svg> 14 dias grátis em qualquer plano. Sem fidelidade. Cancele em 1 clique. Precisa de algo customizado? <a class="js-wa">fala com a gente</a>.</p>
+
+    <div class="guarantee reveal">
+      <div class="seal">✓</div>
+      <div>
+        <h4>14 dias grátis pra testar tudo</h4>
+        <p>Cadastre seu hotel agora e use todas as funcionalidades por 14 dias <b>sem pagar nada e sem cartão de crédito</b>. Se não fizer sentido pro seu negócio, é só não continuar. <b>Risco zero.</b></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="duvidas" class="faq-bg">
+  <div class="wrap" style="max-width:880px">
+    <div class="section-head reveal">
+      <span class="eyebrow">Dúvidas frequentes</span>
+      <h2>Ainda com alguma pergunta?</h2>
+      <p>As respostas para o que mais perguntam antes de começar.</p>
+    </div>
+    <div class="faq reveal">
+      <details><summary>Preciso instalar alguma coisa no computador?<span class="pl">+</span></summary><div class="ans">Não. O Hotelera é 100% na nuvem e funciona no navegador — celular, tablet ou computador. Você acessa de qualquer lugar, sem instalação e sem TI.</div></details>
+      <details><summary>Como funciona o teste grátis de 14 dias?<span class="pl">+</span></summary><div class="ans">Você cadastra seu hotel e usa todas as funcionalidades por 14 dias, sem pagar nada e sem cadastrar cartão de crédito. Se não fizer sentido para o seu negócio, é só não continuar.</div></details>
+      <details><summary>Consigo trazer os dados da minha planilha?<span class="pl">+</span></summary><div class="ans">Sim. Dá para importar quartos e reservas por arquivo CSV, então você não recomeça do zero. Se precisar, a gente te ajuda na migração.</div></details>
+      <details><summary>Meus dados ficam seguros? E a LGPD?<span class="pl">+</span></summary><div class="ans">Sim. Os dados trafegam por conexão segura, ficam criptografados e com backup diário automático. O tratamento segue a LGPD e você pode exportar tudo quando quiser — seus dados são seus.</div></details>
+      <details><summary>Tem fidelidade ou multa de cancelamento?<span class="pl">+</span></summary><div class="ans">Não. Sem fidelidade e sem multa. Você cancela em 1 clique, quando quiser, direto no sistema.</div></details>
+      <details><summary>Como funciona o pagamento? Posso pagar mensal?<span class="pl">+</span></summary><div class="ans">A assinatura pode ser mensal ou anual, e o plano anual sai mais barato (equivale a 2 meses grátis). Você escolhe o plano pelo número de quartos e usuários.</div></details>
+      <details><summary>Tem suporte se eu travar em algo?<span class="pl">+</span></summary><div class="ans">Sim. Suporte por e-mail em todos os planos, prioritário no Pro e no Enterprise, e atendimento dedicado por WhatsApp no plano Master.</div></details>
+      <details><summary>Funciona para mais de uma unidade?<span class="pl">+</span></summary><div class="ans">Sim. O plano Master atende redes com até 50 quartos e mais de uma unidade, mantendo o mesmo padrão de operação, cobrança e relatórios em todas as casas.</div></details>
+    </div>
+    <p class="faq-more reveal">Não encontrou sua resposta? <a class="js-wa">Fale com a gente no WhatsApp</a>.</p>
+  </div>
+</section>
+
+<!-- CONTACT / COMECAR -->
+<section id="comecar" class="comecar">
+  <div class="wrap comecar-grid">
+    <div class="comecar-copy reveal">
+      <span class="eyebrow">Comece hoje</span>
+      <h2>Seu hotel rodando sem planilha <span class="accent">em 5 minutos.</span></h2>
+      <p>Preencha os dados e fale com a gente agora mesmo no WhatsApp. Sem cartão de crédito, sem compromisso.</p>
+      <ul class="ft-list">
+        <li><span class="ck">✓</span> 14 dias grátis com todas as funções</li>
+        <li><span class="ck">✓</span> Ajudamos você a migrar sua planilha</li>
+        <li><span class="ck">✓</span> Sem fidelidade — cancele quando quiser</li>
+      </ul>
+    </div>
+    <div class="comecar-form reveal" data-d="1">
+      <div class="cf-head"><b>Quero começar</b><span>resposta na hora pelo WhatsApp</span></div>
+      <label for="f_nome">Seu nome</label>
+      <input id="f_nome" type="text" placeholder="Como podemos te chamar?">
+      <label for="f_hotel">Nome do hotel / pousada</label>
+      <input id="f_hotel" type="text" placeholder="Ex: Pousada Recanto da Serra">
+      <label for="f_wpp">Seu WhatsApp</label>
+      <input id="f_wpp" type="tel" placeholder="(35) 99999-9999">
+      <label for="f_quartos">Tamanho do hotel</label>
+      <select id="f_quartos">
+        <option>Até 10 quartos</option>
+        <option>Até 20 quartos</option>
+        <option>Até 30 quartos</option>
+        <option>Até 50 quartos</option>
+        <option>Mais de 50 quartos</option>
+      </select>
+      <button type="button" class="btn btn-primary" id="leadSubmit"><svg viewBox="0 0 24 24"><path d="M17.6 6.32A7.85 7.85 0 0 0 12 4a7.94 7.94 0 0 0-6.9 11.9L4 20l4.2-1.1A7.9 7.9 0 0 0 12 19.9a7.94 7.94 0 0 0 5.6-13.58ZM12 18.5a6.6 6.6 0 0 1-3.36-.92l-.24-.14-2.5.65.67-2.43-.16-.25A6.59 6.59 0 1 1 12 18.5Zm3.62-4.94c-.2-.1-1.17-.58-1.35-.64s-.31-.1-.44.1-.5.64-.62.77-.23.15-.43.05a5.41 5.41 0 0 1-1.6-.99 6 6 0 0 1-1.1-1.37c-.12-.2 0-.31.09-.41s.2-.23.3-.35a1.34 1.34 0 0 0 .2-.33.37.37 0 0 0 0-.35c0-.1-.44-1.06-.6-1.45s-.32-.33-.44-.34h-.38a.72.72 0 0 0-.52.24 2.18 2.18 0 0 0-.68 1.62 3.78 3.78 0 0 0 .8 2 8.7 8.7 0 0 0 3.33 2.94c.46.2.83.32 1.11.41a2.69 2.69 0 0 0 1.23.08 2 2 0 0 0 1.31-.93 1.62 1.62 0 0 0 .11-.92c-.04-.09-.17-.14-.37-.24Z"/></svg> Começar pelo WhatsApp</button>
+      <p class="cf-note">Ao enviar, abriremos o WhatsApp com sua mensagem pronta.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a href="#" class="logo">
+          <div class="mark">H</div>
+          <div class="txt"><strong>HOTELERA</strong><span>Hotel App</span></div>
+        </a>
+        <p>Gestão hoteleira completa para pousadas, hotéis e hostels. Reservas, financeiro e equipe em um só lugar.</p>
+      </div>
+      <div class="foot-col">
+        <h5>Produto</h5>
+        <a href="#recursos">Recursos</a>
+        <a href="#planos">Planos</a>
+        <a href="#comparativo">Comparativo</a>
+        <a href="#comecar">Acessar sistema</a>
+      </div>
+      <div class="foot-col">
+        <h5>Empresa</h5>
+        <a href="#">Sobre</a>
+        <a class="js-wa">Contato</a>
+        <a class="js-wa">Suporte</a>
+        <a href="#">Blog</a>
+      </div>
+      <div class="foot-col">
+        <h5>Legal</h5>
+        <a href="#">Termos de uso</a>
+        <a href="#">Privacidade</a>
+        <a href="#">LGPD</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Hotelera · Sistema de Gestão Hoteleira</span>
+      <span><a class="foot-admin" id="waAdminOpen">⚙ Configurar WhatsApp</a> · Feito no Brasil</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  addEventListener('scroll', () => nav.classList.toggle('scrolled', scrollY > 20));
+
+  const mm = document.getElementById('mobileMenu');
+  document.getElementById('burger').onclick = () => mm.classList.add('open');
+  var mfab=document.getElementById('menuFab'); if(mfab)mfab.onclick=()=>mm.classList.add('open');
+  document.getElementById('closeMenu').onclick = () => mm.classList.remove('open');
+  mm.querySelectorAll('a').forEach(a => a.onclick = () => mm.classList.remove('open'));
+
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} });
+  }, { threshold: .12, rootMargin: '0px 0px -40px 0px' });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+</script>
+
+<!-- WhatsApp floating + mobile bar -->
+<a id="waFloat" class="wa-float" href="#" target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24"><path d="M17.6 6.32A7.85 7.85 0 0 0 12 4a7.94 7.94 0 0 0-6.9 11.9L4 20l4.2-1.1A7.9 7.9 0 0 0 12 19.9a7.94 7.94 0 0 0 5.6-13.58ZM12 18.5a6.6 6.6 0 0 1-3.36-.92l-.24-.14-2.5.65.67-2.43-.16-.25A6.59 6.59 0 1 1 12 18.5Zm3.62-4.94c-.2-.1-1.17-.58-1.35-.64s-.31-.1-.44.1-.5.64-.62.77-.23.15-.43.05a5.41 5.41 0 0 1-1.6-.99 6 6 0 0 1-1.1-1.37c-.12-.2 0-.31.09-.41s.2-.23.3-.35a1.34 1.34 0 0 0 .2-.33.37.37 0 0 0 0-.35c0-.1-.44-1.06-.6-1.45s-.32-.33-.44-.34h-.38a.72.72 0 0 0-.52.24 2.18 2.18 0 0 0-.68 1.62 3.78 3.78 0 0 0 .8 2 8.7 8.7 0 0 0 3.33 2.94c.46.2.83.32 1.11.41a2.69 2.69 0 0 0 1.23.08 2 2 0 0 0 1.31-.93 1.62 1.62 0 0 0 .11-.92c-.04-.09-.17-.14-.37-.24Z"/></svg></a>
+<div class="mobile-cta">
+  <a href="#comecar" class="btn btn-primary">Começar grátis</a>
+  <a id="waMobile" class="wa-btn" href="#" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M17.6 6.32A7.85 7.85 0 0 0 12 4a7.94 7.94 0 0 0-6.9 11.9L4 20l4.2-1.1A7.9 7.9 0 0 0 12 19.9a7.94 7.94 0 0 0 5.6-13.58ZM12 18.5a6.6 6.6 0 0 1-3.36-.92l-.24-.14-2.5.65.67-2.43-.16-.25A6.59 6.59 0 1 1 12 18.5Zm3.62-4.94c-.2-.1-1.17-.58-1.35-.64s-.31-.1-.44.1-.5.64-.62.77-.23.15-.43.05a5.41 5.41 0 0 1-1.6-.99 6 6 0 0 1-1.1-1.37c-.12-.2 0-.31.09-.41s.2-.23.3-.35a1.34 1.34 0 0 0 .2-.33.37.37 0 0 0 0-.35c0-.1-.44-1.06-.6-1.45s-.32-.33-.44-.34h-.38a.72.72 0 0 0-.52.24 2.18 2.18 0 0 0-.68 1.62 3.78 3.78 0 0 0 .8 2 8.7 8.7 0 0 0 3.33 2.94c.46.2.83.32 1.11.41a2.69 2.69 0 0 0 1.23.08 2 2 0 0 0 1.31-.93 1.62 1.62 0 0 0 .11-.92c-.04-.09-.17-.14-.37-.24Z"/></svg></a>
+</div>
+
+<button class="menu-fab" id="menuFab" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="20" y2="18"/></svg></button>
+
+<!-- GIFT POPUP -->
+<div class="gift-pop" id="giftPop" aria-hidden="true">
+  <div class="gift-card" role="dialog" aria-modal="true" aria-label="Você ganhou um presente">
+    <button class="gift-x" id="giftClose" aria-label="Fechar">&times;</button>
+    <div class="gift-visual gv-ebook">
+      <div class="gv-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg></div>
+      <div class="gv-book">
+        <div class="gv-cover">
+          <img class="gv-logo" src="data:image/png;base64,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" alt="Hotelera" width="138" height="140">
+          <span class="eb">E-book grátis</span>
+          <h4>Hotel<br>Lucrativo</h4>
+          <span class="rule"></span>
+          <p>Gestão, controle de caixa e vendas para a sua hospedagem</p>
+          <span class="bk-foot">HOTELERA &middot; Hotel App</span>
+        </div>
+      </div>
+      <span class="gv-chip c1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Controle de caixa</span>
+      <span class="gv-chip c2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Mais vendas</span>
+    </div>
+    <div class="gift-offer">
+      <span class="go-gift"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5C9 3 12 5 12 8c0-3 3-5 4.5-5a2.5 2.5 0 0 1 0 5"/></svg></span>
+      <span class="go-name">E-book <b>Hotel Lucrativo</b> — gestão, caixa &amp; vendas</span>
+      <span class="go-old">R$&nbsp;97</span>
+      <span class="go-free">GRÁTIS</span>
+    </div>
+    <h3 class="gift-h">Espera aí, você <span>ganhou</span> um presente!</h3>
+    <p class="gift-p">Hoje, <b id="giftDay">dia 25</b>, o e-book <b>Hotel Lucrativo</b> está liberado de graça: aprenda a organizar a gestão, ter controle de caixa, enxergar seu fluxo financeiro e vender mais na sua hospedagem.</p>
+    <p class="gift-timer">A oferta expira em <b id="giftClock">00:00:00</b></p>
+    <button class="gift-cta" id="giftCta">Quero meu e-book grátis</button>
+    <button class="gift-skip" id="giftSkip">Agora não, obrigado</button>
+  </div>
+</div>
+
+<!-- WhatsApp admin -->
+<div class="wa-admin" id="waAdmin">
+  <div class="wa-admin-card">
+    <button class="wa-close" aria-label="Fechar">&times;</button>
+    <h4>WhatsApp de atendimento</h4>
+    <p>As mensagens enviadas pela landing page chegam neste número.</p>
+    <div id="waCurrentWrap">
+      <div class="wa-current"><span class="dotg"></span> Número conectado: <b id="waNumDisplay">(35) 99775-8911</b></div>
+      <button class="btn btn-ghost" id="waLogout">Desconectar este número</button>
+    </div>
+    <div id="waLogin" style="display:none">
+      <label for="waInput">Conectar outro número (com DDD)</label>
+      <input id="waInput" type="tel" placeholder="(35) 99775-8911">
+      <div class="wa-err" id="waErr"></div>
+      <button class="btn btn-primary" id="waConnect">Conectar número</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var DEFAULT_WA='5535997758911';
+  function getWA(){try{return localStorage.getItem('hotelera_wa')||DEFAULT_WA}catch(e){return window.__wa||DEFAULT_WA}}
+  function setWA(n){try{localStorage.setItem('hotelera_wa',n)}catch(e){window.__wa=n} refresh();}
+  function fmt(n){var d=(n||'').replace(/\D/g,'');if(d.indexOf('55')===0)d=d.slice(2);var ddd=d.slice(0,2),r=d.slice(2);if(r.length===9)return '('+ddd+') '+r.slice(0,5)+'-'+r.slice(5);if(r.length===8)return '('+ddd+') '+r.slice(0,4)+'-'+r.slice(4);return n;}
+  function link(t){return 'https://wa.me/'+getWA()+(t?'?text='+encodeURIComponent(t):'');}
+  function refresh(){
+    var f=document.getElementById('waFloat'); if(f)f.href=link('Olá! Vim pela landing page do Hotelera e quero saber mais.');
+    var m=document.getElementById('waMobile'); if(m)m.href=link('Olá! Vim pela landing page do Hotelera e quero saber mais.');
+    var d=document.getElementById('waNumDisplay'); if(d)d.textContent=fmt(getWA());
+  }
+  // generic WhatsApp links
+  document.querySelectorAll('.js-wa').forEach(function(a){a.style.cursor='pointer';a.addEventListener('click',function(e){e.preventDefault();window.open(link('Olá! Tenho uma dúvida sobre o Hotelera.'),'_blank');});});
+  // ===== GIFT POPUP =====
+  (function(){
+    var pop=document.getElementById('giftPop'); if(!pop)return;
+    var KEY='hotelera_gift_seen';
+    function seen(){try{return localStorage.getItem(KEY)==='1'}catch(e){return window.__giftSeen===1}}
+    function mark(){try{localStorage.setItem(KEY,'1')}catch(e){window.__giftSeen=1}}
+    function openP(){pop.classList.add('open');pop.setAttribute('aria-hidden','false');}
+    function closeP(){pop.classList.remove('open');pop.setAttribute('aria-hidden','true');mark();}
+    var dEl=document.getElementById('giftDay'); if(dEl)dEl.textContent='dia '+new Date().getDate();
+    var clk=document.getElementById('giftClock');
+    function pad(n){return (n<10?'0':'')+n;}
+    function tick(){var now=new Date(),end=new Date();end.setHours(23,59,59,0);var s=Math.max(0,Math.floor((end-now)/1000));if(clk)clk.textContent=pad(Math.floor(s/3600))+':'+pad(Math.floor(s%3600/60))+':'+pad(s%60);}
+    tick(); setInterval(tick,1000);
+    document.getElementById('giftClose').addEventListener('click',closeP);
+    document.getElementById('giftSkip').addEventListener('click',closeP);
+    pop.addEventListener('click',function(e){if(e.target===pop)closeP();});
+    document.addEventListener('keydown',function(e){if(e.key==='Escape'&&pop.classList.contains('open'))closeP();});
+    document.getElementById('giftCta').addEventListener('click',function(){window.open(link('Olá! Quero receber o e-book grátis \uD83D\uDCD8 "Hotel Lucrativo" — gestão, controle de caixa e vendas para o meu hotel.'),'_blank');closeP();});
+    if(!seen()) setTimeout(openP, 2800);
+    window.openGift=openP; // chame openGift() no console para revisar
+  })();
+  // lead form -> WhatsApp
+  var sb=document.getElementById('leadSubmit');
+  if(sb)sb.addEventListener('click',function(){
+    var nome=(document.getElementById('f_nome').value||'').trim();
+    var hotel=(document.getElementById('f_hotel').value||'').trim();
+    var wpp=(document.getElementById('f_wpp').value||'').trim();
+    var q=document.getElementById('f_quartos').value;
+    var msg='Olá! Quero começar o teste grátis do Hotelera.\n\n'
+      +'Nome: '+(nome||'(não informado)')+'\n'
+      +'Hotel/Pousada: '+(hotel||'(não informado)')+'\n'
+      +'WhatsApp: '+(wpp||'(não informado)')+'\n'
+      +'Tamanho: '+q;
+    window.open(link(msg),'_blank');
+  });
+  // billing toggle
+  var plans=[].slice.call(document.querySelectorAll('.plan[data-anual]'));
+  document.querySelectorAll('.bt-opt').forEach(function(b){b.addEventListener('click',function(){
+    document.querySelectorAll('.bt-opt').forEach(function(x){x.classList.remove('active');});
+    b.classList.add('active');
+    var mode=b.getAttribute('data-bill');
+    plans.forEach(function(p){
+      var v=mode==='anual'?p.getAttribute('data-anual'):p.getAttribute('data-mensal');
+      var amt=p.querySelector('.amt'); if(amt)amt.textContent='R$ '+v;
+      var bill=p.querySelector('.bill'); if(bill)bill.textContent=mode==='anual'?'no plano anual · cobrado 1x/ano':'no plano mensal · cancele quando quiser';
+    });
+  });});
+  // admin modal
+  var modal=document.getElementById('waAdmin'), open=document.getElementById('waAdminOpen');
+  function showCurrent(){document.getElementById('waLogin').style.display='none';document.getElementById('waCurrentWrap').style.display='block';document.getElementById('waNumDisplay').textContent=fmt(getWA());document.getElementById('waErr').textContent='';}
+  if(open)open.addEventListener('click',function(e){e.preventDefault();showCurrent();modal.classList.add('open');});
+  if(modal){modal.querySelector('.wa-close').addEventListener('click',function(){modal.classList.remove('open');});modal.addEventListener('click',function(e){if(e.target===modal)modal.classList.remove('open');});}
+  var lo=document.getElementById('waLogout');
+  if(lo)lo.addEventListener('click',function(){document.getElementById('waCurrentWrap').style.display='none';document.getElementById('waLogin').style.display='block';var i=document.getElementById('waInput');i.value='';i.focus();});
+  var cn=document.getElementById('waConnect');
+  if(cn)cn.addEventListener('click',function(){
+    var d=(document.getElementById('waInput').value||'').replace(/\D/g,'');
+    if(d.indexOf('55')===0)d=d.slice(2);
+    if(d.length<10||d.length>11){document.getElementById('waErr').textContent='Número inválido. Use DDD + número, ex: (35) 99775-8911.';return;}
+    setWA('55'+d); showCurrent();
+  });
+  refresh();
+})();
+</script>
+</body>
+</html>
